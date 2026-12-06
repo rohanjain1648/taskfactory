@@ -1,0 +1,233 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+....................................sssssssssssssssssssss............... [ 64%]
+...ss................................................................... [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+.......s...........FFFFFFFFFFFFFF....................................... [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+.........................                                                [100%]
+=================================== FAILURES ===================================
+_________________________ test_aliases_stored_as_tuple _________________________
+tests/test_tf_command_aliases.py:31: in test_aliases_stored_as_tuple
+    assert click.Command("x").aliases == ()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Command' object has no attribute 'aliases'
+__________________ test_invoke_by_canonical_and_alias[remove] __________________
+tests/test_tf_command_aliases.py:37: in test_invoke_by_canonical_and_alias
+    result = CliRunner().invoke(make_cli(), [name])
+                                ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+____________________ test_invoke_by_canonical_and_alias[rm] ____________________
+tests/test_tf_command_aliases.py:37: in test_invoke_by_canonical_and_alias
+    result = CliRunner().invoke(make_cli(), [name])
+                                ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+___________________ test_invoke_by_canonical_and_alias[del] ____________________
+tests/test_tf_command_aliases.py:37: in test_invoke_by_canonical_and_alias
+    result = CliRunner().invoke(make_cli(), [name])
+                                ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+______________________ test_get_command_and_list_commands ______________________
+tests/test_tf_command_aliases.py:44: in test_get_command_and_list_commands
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+___________________ test_help_lists_aliases_and_hides_hidden ___________________
+tests/test_tf_command_aliases.py:53: in test_help_lists_aliases_and_hides_hidden
+    result = CliRunner().invoke(make_cli(), ["--help"])
+                                ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+____________________ test_alias_collision_with_command_name ____________________
+tests/test_tf_command_aliases.py:62: in test_alias_collision_with_command_name
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+___________________ test_alias_collision_with_existing_alias ___________________
+tests/test_tf_command_aliases.py:71: in test_alias_collision_with_existing_alias
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+_________________________ test_collision_via_decorator _________________________
+tests/test_tf_command_aliases.py:80: in test_collision_via_decorator
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+________________________ test_suggestion_for_alias_typo ________________________
+tests/test_tf_command_aliases.py:89: in test_suggestion_for_alias_typo
+    result = CliRunner().invoke(make_cli(), ["dle"])
+                                ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+_________________ test_completion_offers_canonical_names_only __________________
+tests/test_tf_command_aliases.py:96: in test_completion_offers_canonical_names_only
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+_________________________ test_chain_mode_with_aliases _________________________
+tests/test_tf_command_aliases.py:113: in test_chain_mode_with_aliases
+    @cli.command(aliases=["a"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+_______________________ test_usage_shows_alias_as_typed ________________________
+tests/test_tf_command_aliases.py:131: in test_usage_shows_alias_as_typed
+    @cli.command(aliases=["rm"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+_______________________ test_info_dict_includes_aliases ________________________
+tests/test_tf_command_aliases.py:142: in test_info_dict_includes_aliases
+    cli = make_cli()
+          ^^^^^^^^^^
+tests/test_tf_command_aliases.py:13: in make_cli
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+=========================== short test summary info ============================
+FAILED tests/test_tf_command_aliases.py::test_aliases_stored_as_tuple - Attri...
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[remove]
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[rm]
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[del]
+FAILED tests/test_tf_command_aliases.py::test_get_command_and_list_commands
+FAILED tests/test_tf_command_aliases.py::test_help_lists_aliases_and_hides_hidden
+FAILED tests/test_tf_command_aliases.py::test_alias_collision_with_command_name
+FAILED tests/test_tf_command_aliases.py::test_alias_collision_with_existing_alias
+FAILED tests/test_tf_command_aliases.py::test_collision_via_decorator - TypeE...
+FAILED tests/test_tf_command_aliases.py::test_suggestion_for_alias_typo - Typ...
+FAILED tests/test_tf_command_aliases.py::test_completion_offers_canonical_names_only
+FAILED tests/test_tf_command_aliases.py::test_chain_mode_with_aliases - TypeE...
+FAILED tests/test_tf_command_aliases.py::test_usage_shows_alias_as_typed - Ty...
+FAILED tests/test_tf_command_aliases.py::test_info_dict_includes_aliases - Ty...
+14 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 9.77s

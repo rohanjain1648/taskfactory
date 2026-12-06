@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-bytesize-param-type"
+    },
+    "trial_name": "click-bytesize-param-type__TuvdyCi",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-bytesize-param-type\\oracle\\2026-12-06__21-14-40",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "f5d7f010-1161-448d-936d-446b7cf1c1ec"
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8>
+<title>taskfactory · pallets/click run report</title>
+<style>
+:root{--ink:#1b1f24;--mut:#5b6470;--line:#e3e6ea;--bg:#fbfbfa;--ok:#1f7a4d;--bad:#b42318;--acc:#2f5bd3}
+body{font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);margin:0}
+main{max-width:1180px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:32px 0 8px}
+.meta{color:var(--mut);font-size:13px} code{font:12px ui-monospace,Consolas,monospace;background:#eef0f3;padding:1px 4px;border-radius:3px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:20px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.k{color:var(--mut);font-size:12px} .v{font-size:20px;font-weight:600;margin-top:2px}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;background:#f6f7f8}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap} .sub{color:var(--mut);font-size:12px}
+.small{font-size:12px} .tag{font-size:12px;background:#eef2fb;color:var(--acc);padding:2px 6px;border-radius:10px;white-space:nowrap}
+.b{display:inline-block;min-width:34px;text-align:center;border-radius:4px;padding:0 4px;font-size:12px;font-weight:600}
+.b.ok{background:#e6f4ec;color:var(--ok)} .b.bad{background:#fdecea;color:var(--bad)} .b.na{background:#eef0f3;color:var(--mut)}
+.hot{background:#fff4e5}
+</style></head><body><main>
+<h1>Coding task factory: pallets/click</h1>
+<div class=meta>base <code>8.5.1</code> <code>cf19179e8e2fd54c601378cec9e0d21bb12b6fb1</code> ·
+upstream checked <code>08b803cf32ce</code> · 0.25.0 · run <code>click-r1</code></div>
+<div class=cards><div class=card><div class=k>tasks accepted</div><div class=v>5 / 5 built</div></div><div class=card><div class=k>Harbor matrix</div><div class=v>all green</div></div><div class=card><div class=k>mean mutation score</div><div class=v>0.79</div></div><div class=card><div class=k>repairs used</div><div class=v>1</div></div><div class=card><div class=k>model cost</div><div class=v>$2.38</div></div></div>
+<h2>Accepted task packages</h2>
+<table><tr><th>task</th><th>archetype</th><th class=num>F2P</th><th class=num>P2P</th><th class=num>simulated nop / oracle</th>
+<th class=num>Harbor nop / oracle</th><th class=num>mutation</th><th class=num>upstream F2P pass</th><th class=num>clarity / realism</th>
+<th class=num>attempts</th><th class=num>cost</th></tr><tr><td><b>click-bytesize-param-type</b><div class=sub>Add a ByteSize parameter type that parses human-readable sizes into integers</div></td><td><span class=tag>new-parameter-type</span></td><td class=num>36</td><td class=num>2434</td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num>0.73<div class=sub>22/30 killed</div></td><td class=num>0/36</td><td class=num>4/4</td><td class=num>1</td><td class=num>$0.25</td></tr><tr><td><b>click-command-aliases</b><div class=sub>Support aliases for subcommands in groups</div></td><td><span class=tag>decorators-and-api</span></td><td class=num>14</td><td class=num>2434</td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num>0.83<div class=sub>25/30 killed</div></td><td class=num>0/14</td><td class=num>4/4</td><td class=num>1</td><td class=num>$0.30</td></tr><tr><td><b>click-result-assertion-helpers</b><div class=sub>Add assertion helpers to click.testing.Result</div></td><td><span class=tag>testing-utilities</span></td><td class=num>11</td><td class=num>2434</td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num>0.77<div class=sub>23/30 killed</div></td><td class=num>0/11</td><td class=num>4/4</td><td class=num>1</td><td class=num>$0.17</td></tr><tr><td><b>click-option-conflicts-with</b><div class=sub>Let options declare other parameters they cannot be combined with</div></td><td><span class=tag>option-validation-rule</span></td><td class=num>15</td><td class=num>2434</td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num>0.63<div class=sub>19/30 killed</div></td><td class=num>0/15</td><td class=num>4/3</td><td class=num>1</td><td class=num>$0.27</td></tr><tr><td><b>click-choice-descriptions-completion</b><div class=sub>Let Choice carry per-value descriptions shown in shell completion and help</div></td><td><span class=tag>shell-completion</span></td><td class=num>13</td><td class=num>2434</td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num><span class='b ok'>0.00</span> <span class='b ok'>1.00</span></td><td class=num>1.00<div class=sub>23/23 killed</div></td><td class=num>0/13</td><td class=num>4/4</td><td class=num>2</td><td class=num>$0.57</td></tr></table>
+<p class=sub>Expected: nop = 0.00 (feature tests fail, regressions pass), oracle = 1.00. "Upstream F2P pass" counts feature tests passing on upstream HEAD; less than the total means the feature does not exist upstream.
+Mutation = share of mutants of the reference patch that the feature tests catch.</p>
+<h2>Variation: file overlap between accepted tasks (Jaccard, 0 = disjoint)</h2>
+<table style="width:auto"><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><th>1</th><td class='num '>1.00</td><td class='num '>0.00</td><td class='num '>0.00</td><td class='num '>0.00</td><td class='num hot'>1.00</td></tr><tr><th>2</th><td class='num '>0.00</td><td class='num '>1.00</td><td class='num '>0.00</td><td class='num hot'>1.00</td><td class='num '>0.00</td></tr><tr><th>3</th><td class='num '>0.00</td><td class='num '>0.00</td><td class='num '>1.00</td><td class='num '>0.00</td><td class='num '>0.00</td></tr><tr><th>4</th><td class='num '>0.00</td><td class='num hot'>1.00</td><td class='num '>0.00</td><td class='num '>1.00</td><td class='num '>0.00</td></tr><tr><th>5</th><td class='num hot'>1.00</td><td class='num '>0.00</td><td class='num '>0.00</td><td class='num '>0.00</td><td class='num '>1.00</td></tr></table>
+<h2>Rejected / replaced candidates</h2>
+<table><tr><th>candidate</th><th>archetype</th><th>attempts</th><th>last blocking problem</th></tr><tr><td colspan=4 class=sub>none</td></tr></table>
+</main></body></html>

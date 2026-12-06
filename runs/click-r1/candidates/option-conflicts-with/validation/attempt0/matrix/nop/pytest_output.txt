@@ -1,0 +1,227 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+....................................sssssssssssssssssssss............... [ 64%]
+...ss................................................................... [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+.......s...........FFFFFFFFFFFFFFF...................................... [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+____________________________ test_both_given_errors ____________________________
+tests/test_tf_option_conflicts_with.py:19: in test_both_given_errors
+    cli = make_cmd(json_kw={"conflicts_with": ["yaml_"]})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_______________________ test_one_or_none_given_ok[args0] _______________________
+tests/test_tf_option_conflicts_with.py:27: in test_one_or_none_given_ok
+    cli = make_cmd(json_kw={"conflicts_with": ["yaml_"]})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_______________________ test_one_or_none_given_ok[args1] _______________________
+tests/test_tf_option_conflicts_with.py:27: in test_one_or_none_given_ok
+    cli = make_cmd(json_kw={"conflicts_with": ["yaml_"]})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_______________________ test_one_or_none_given_ok[args2] _______________________
+tests/test_tf_option_conflicts_with.py:27: in test_one_or_none_given_ok
+    cli = make_cmd(json_kw={"conflicts_with": ["yaml_"]})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+__________________ test_single_string_accepted_and_attribute ___________________
+tests/test_tf_option_conflicts_with.py:33: in test_single_string_accepted_and_attribute
+    opt = click.Option(["--json"], conflicts_with="yaml")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+____________________ test_symmetric_declared_on_other_side _____________________
+tests/test_tf_option_conflicts_with.py:43: in test_symmetric_declared_on_other_side
+    cli = make_cmd(yaml_kw={"conflicts_with": "json_"})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:11: in make_cmd
+    @click.option("--yaml", "yaml_", is_flag=True, **(yaml_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+________________________ test_both_declare_single_error ________________________
+tests/test_tf_option_conflicts_with.py:50: in test_both_declare_single_error
+    cli = make_cmd(
+tests/test_tf_option_conflicts_with.py:11: in make_cmd
+    @click.option("--yaml", "yaml_", is_flag=True, **(yaml_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_________________________ test_envvar_and_cli_conflict _________________________
+tests/test_tf_option_conflicts_with.py:60: in test_envvar_and_cli_conflict
+    cli = make_cmd(yaml_kw={"envvar": "TF_YAML"}, json_kw={"conflicts_with": "yaml_"})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+________________________ test_defaults_do_not_conflict _________________________
+tests/test_tf_option_conflicts_with.py:68: in test_defaults_do_not_conflict
+    @click.option("--json", "json_", default="a", conflicts_with="yaml_")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+______________________ test_default_map_does_not_conflict ______________________
+tests/test_tf_option_conflicts_with.py:79: in test_default_map_does_not_conflict
+    cli = make_cmd(
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+___________________ test_default_map_plus_cli_other_side_ok ____________________
+tests/test_tf_option_conflicts_with.py:91: in test_default_map_plus_cli_other_side_ok
+    cli = make_cmd(
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_____________________ test_unknown_name_raises_type_error ______________________
+tests/test_tf_option_conflicts_with.py:99: in test_unknown_name_raises_type_error
+    cli = make_cmd(json_kw={"conflicts_with": ["nope"]})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+_______________________ test_resilient_parsing_no_error ________________________
+tests/test_tf_option_conflicts_with.py:105: in test_resilient_parsing_no_error
+    cli = make_cmd(json_kw={"conflicts_with": "yaml_"})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_tf_option_conflicts_with.py:10: in make_cmd
+    @click.option("--json", "json_", is_flag=True, **(json_kw or {}))
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+________________________ test_prompt_counts_as_supplied ________________________
+tests/test_tf_option_conflicts_with.py:112: in test_prompt_counts_as_supplied
+    @click.option("--json", "json_", is_flag=True, conflicts_with="name")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:374: in decorator
+    _param_memo(f, cls(param_decls, **attrs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+________________________________ test_info_dict ________________________________
+tests/test_tf_option_conflicts_with.py:123: in test_info_dict
+    opt = click.Option(["--json"], conflicts_with="yaml")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+=========================== short test summary info ============================
+FAILED tests/test_tf_option_conflicts_with.py::test_both_given_errors - TypeE...
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]
+FAILED tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute
+FAILED tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side
+FAILED tests/test_tf_option_conflicts_with.py::test_both_declare_single_error
+FAILED tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok
+FAILED tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error
+FAILED tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error
+FAILED tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied
+FAILED tests/test_tf_option_conflicts_with.py::test_info_dict - TypeError: Pa...
+15 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 16.25s

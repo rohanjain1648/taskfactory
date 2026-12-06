@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-command-aliases"
+    },
+    "trial_name": "click-command-aliases__Azaf7dH",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-command-aliases\\oracle\\2026-12-06__21-15-56",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "46b93f97-6c4a-465e-b12e-a1d415f94b62"
+}

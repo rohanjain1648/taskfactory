@@ -1,0 +1,87 @@
+{
+  "id": "choice-descriptions-completion",
+  "title": "Let Choice carry per-value descriptions shown in shell completion and help",
+  "archetype": "shell-completion",
+  "accepted": true,
+  "attempts": 2,
+  "history": [
+    {
+      "attempt": 0,
+      "ok": false,
+      "problems": [
+        "the implementation breaks existing tests (must stay backwards compatible): tests/test_info_dict.py::test_parameter[Choice ParamType]"
+      ],
+      "evidence": {
+        "base_existing_passing": 2434,
+        "base_existing_not_passing": 25,
+        "new_tests": 13
+      }
+    },
+    {
+      "attempt": 1,
+      "ok": true,
+      "problems": [],
+      "evidence": {
+        "base_existing_passing": 2434,
+        "base_existing_not_passing": 25,
+        "new_tests": 13,
+        "sim_nop_reward": 0.0,
+        "sim_oracle_reward": 1.0,
+        "sim_oracle_rerun_reward": 1.0,
+        "flaky_tests": 0,
+        "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+        "upstream_f2p_passing": 0,
+        "upstream_f2p_total": 13,
+        "review_clarity": 4,
+        "review_realism": 4,
+        "review_difficulty": "easy",
+        "mutation_score": 1.0,
+        "mutants": 23,
+        "mutants_killed": 23
+      }
+    }
+  ],
+  "seconds": 336,
+  "cost_usd": 0.569,
+  "task_dir": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-choice-descriptions-completion",
+  "f2p": 13,
+  "p2p": 2434,
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 13,
+    "sim_nop_reward": 0.0,
+    "sim_oracle_reward": 1.0,
+    "sim_oracle_rerun_reward": 1.0,
+    "flaky_tests": 0,
+    "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "upstream_f2p_passing": 0,
+    "upstream_f2p_total": 13,
+    "review_clarity": 4,
+    "review_realism": 4,
+    "review_difficulty": "easy",
+    "mutation_score": 1.0,
+    "mutants": 23,
+    "mutants_killed": 23
+  },
+  "harbor": {
+    "nop": {
+      "reward": 0.0,
+      "expected": 0.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 36.7,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-choice-descriptions-completion\\nop\\2026-12-06__21-19-10\\click-choice-descriptions-comple__6bgtJyb"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "expected": 1.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 37.0,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-choice-descriptions-completion\\oracle\\2026-12-06__21-19-47\\click-choice-descriptions-comple__5UGYzJH"
+    }
+  }
+}

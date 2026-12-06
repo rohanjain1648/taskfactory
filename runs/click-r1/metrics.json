@@ -1,0 +1,61 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "base_ref": "8.5.1",
+  "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "harbor_version": "0.25.0",
+  "candidates_proposed": 12,
+  "candidates_built": 5,
+  "accepted": 5,
+  "rejected": 0,
+  "acceptance_rate": 1.0,
+  "first_try_accepts": 4,
+  "total_repairs": 1,
+  "harbor_matrix_all_green": true,
+  "mean_mutation_score": 0.793,
+  "total_llm_cost_usd": 2.38,
+  "llm_calls": 12,
+  "archetypes_covered": [
+    "decorators-and-api",
+    "new-parameter-type",
+    "option-validation-rule",
+    "shell-completion",
+    "testing-utilities"
+  ],
+  "file_overlap_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

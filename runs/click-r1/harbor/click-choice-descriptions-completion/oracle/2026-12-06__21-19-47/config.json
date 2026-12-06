@@ -1,0 +1,12 @@
+{
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-choice-descriptions-completion\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-choice-descriptions-completion"
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+diff --git a/CHANGES.md b/CHANGES.md
+index 9fdc700..04be674 100644
+--- a/CHANGES.md
++++ b/CHANGES.md
+@@ -1,3 +1,9 @@
++## Unreleased
++
++- Add {meth}`testing.Result.assert_exit_code`, {meth}`testing.Result.assert_success`
++  and {meth}`testing.Result.reraise`. A failed assertion includes the captured output
++  and the traceback of any exception.
++
+ ## Version 8.5.1
+ 
+ Released 2026-11-09
+diff --git a/docs/testing.md b/docs/testing.md
+index f4ee0cb..a7cfb0b 100644
+--- a/docs/testing.md
++++ b/docs/testing.md
+@@ -53,6 +53,16 @@ def test_hello_world():
+   assert result.output == 'Hello Peter!\n'
+ ```
+ 
++Use {meth}`Result.assert_success` or {meth}`Result.assert_exit_code` to check
++the exit code. A failure includes the captured output and any traceback in the
++error message. {meth}`Result.reraise` re-raises a captured exception with its
++original traceback.
++
++```python
++result = runner.invoke(hello, ['Peter']).assert_success()
++runner.invoke(hello, []).assert_exit_code(2)
++```
++
+ ## Subcommands
+ 
+ A subcommand name must be specified in the `args` parameter
+diff --git a/src/click/testing.py b/src/click/testing.py
+index 58696e9..3500dc6 100644
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -8,6 +8,7 @@ import pdb
+ import shlex
+ import sys
+ import tempfile
++import traceback
+ import typing as t
+ from types import TracebackType
+ 
+@@ -309,6 +310,68 @@ class Result:
+             "\r\n", "\n"
+         )
+ 
++    def assert_exit_code(self, expected: int = 0) -> Result:
++        """Assert that the command exited with the ``expected`` exit code.
++
++        On mismatch, the :exc:`AssertionError` message contains the captured
++        output and, if the command raised an unexpected exception, its
++        traceback.
++
++        :param expected: The expected exit code. Defaults to ``0``.
++        :return: This result, so calls can be chained.
++
++        .. versionadded:: 8.6
++        """
++        if self.exit_code == expected:
++            return self
++
++        lines = [f"Expected exit code {expected}, got {self.exit_code}."]
++        output = self.output
++
++        if output:
++            lines.append("Output:")
++            lines.extend(f"  {line}" for line in output.rstrip("\n").split("\n"))
++        else:
++            lines.append("Output: <empty>")
++
++        if self.exception is not None and not isinstance(self.exception, SystemExit):
++            if self.exc_info is not None:
++                formatted = traceback.format_exception(*self.exc_info)
++            else:
++                formatted = traceback.format_exception(
++                    type(self.exception), self.exception, self.exception.__traceback__
++                )
++
++            lines.append("Exception:")
++            lines.append("".join(formatted).rstrip("\n"))
++
++        raise AssertionError("\n".join(lines))
++
++    def assert_success(self) -> Result:
++        """Assert that the command exited with code ``0``. Alias for
++        ``assert_exit_code(0)``.
++
++        .. versionadded:: 8.6
++        """
++        return self.assert_exit_code(0)
++
++    def reraise(self) -> Result:
++        """Re-raise the exception captured during the invocation, with its
++        original traceback. If no exception was captured, or it is a
++        :exc:`SystemExit`, return this result unchanged.
++
++        .. versionadded:: 8.6
++        """
++        exc = self.exception
++
++        if exc is None or isinstance(exc, SystemExit):
++            return self
++
++        if self.exc_info is not None and self.exc_info[2] is not None:
++            raise exc.with_traceback(self.exc_info[2])
++
++        raise exc
++
+     def __repr__(self) -> str:
+         exc_str = repr(self.exception) if self.exception else "okay"
+         return f"<{type(self).__name__} {exc_str}>"

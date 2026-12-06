@@ -1,0 +1,20 @@
+{
+  "nop": {
+    "reward": 0.0,
+    "expected": 0.0,
+    "ok": true,
+    "exception": null,
+    "returncode": 0,
+    "seconds": 37.2,
+    "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-command-aliases\\nop\\2026-12-06__21-15-19\\click-command-aliases__Pc3fjZv"
+  },
+  "oracle": {
+    "reward": 1.0,
+    "expected": 1.0,
+    "ok": true,
+    "exception": null,
+    "returncode": 0,
+    "seconds": 40.2,
+    "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-command-aliases\\oracle\\2026-12-06__21-15-56\\click-command-aliases__Azaf7dH"
+  }
+}

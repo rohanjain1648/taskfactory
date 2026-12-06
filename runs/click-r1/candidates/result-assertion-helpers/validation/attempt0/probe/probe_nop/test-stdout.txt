@@ -1,0 +1,27 @@
+[test.sh] test runner exit code: 1
+           ^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'reraise'
+_______________________ test_reraise_ignores_system_exit _______________________
+tests/test_tf_result_assertion_helpers.py:101: in test_reraise_ignores_system_exit
+    assert r.reraise() is r
+           ^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'reraise'
+____________________ test_methods_do_not_change_attributes _____________________
+tests/test_tf_result_assertion_helpers.py:108: in test_methods_do_not_change_attributes
+    r.assert_exit_code(5)
+    ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+=========================== short test summary info ============================
+FAILED tests/test_tf_result_assertion_helpers.py::test_success_returns_self
+FAILED tests/test_tf_result_assertion_helpers.py::test_expected_nonzero_matches
+FAILED tests/test_tf_result_assertion_helpers.py::test_mismatch_message_prefix_and_indented_output
+FAILED tests/test_tf_result_assertion_helpers.py::test_assert_success_failure_message
+FAILED tests/test_tf_result_assertion_helpers.py::test_empty_output - Attribu...
+FAILED tests/test_tf_result_assertion_helpers.py::test_exception_traceback_included
+FAILED tests/test_tf_result_assertion_helpers.py::test_system_exit_has_no_exception_section
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_original_exception_and_traceback
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_returns_self_without_exception
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_ignores_system_exit
+FAILED tests/test_tf_result_assertion_helpers.py::test_methods_do_not_change_attributes
+11 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 14.28s
+[grade] reward=0.0 F2P 0/0 P2P 0/0

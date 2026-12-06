@@ -1,0 +1,326 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 25%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+....................................sssssssssssssssssssss............... [ 63%]
+...ss................................................................... [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+.......s...........FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF................. [ 75%]
+........................................................................ [ 77%]
+........................................................................ [ 80%]
+........................................................................ [ 83%]
+........................................................................ [ 86%]
+........................................................................ [ 89%]
+........................................................................ [ 92%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+...............................................                          [100%]
+=================================== FAILURES ===================================
+_____________________________ test_conversion[0-0] _____________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+___________________________ test_conversion[512-512] ___________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[512B-512] ___________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[10K-10000] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_________________________ test_conversion[10KB-10000] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_________________________ test_conversion[2M-2000000] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________ test_conversion[2GB-2000000000] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+______________________ test_conversion[1T-1000000000000] _______________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[1KiB-1024] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[1Ki-1024] ___________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________ test_conversion[1.5MiB-1572864] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________ test_conversion[3Gi-3221225472] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_____________________ test_conversion[1TiB-1099511627776] ______________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[1.5K-1500] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_________________________ test_conversion[1.5KiB-1536] _________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+____________________________ test_conversion[0.9-0] ____________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[1kib-1024] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_conversion[1KIB-1024] __________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________ test_conversion[1gb-1000000000] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+________________________ test_conversion[  10 K -10000] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________ test_conversion[10   KiB-10240] ________________________
+tests/test_tf_bytesize_param_type.py:43: in test_conversion
+    assert click.ByteSize().convert(text, None, None) == expected
+           ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+______________________________ test_invalid[abc] _______________________________
+tests/test_tf_bytesize_param_type.py:48: in test_invalid
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+______________________________ test_invalid[10X] _______________________________
+tests/test_tf_bytesize_param_type.py:48: in test_invalid
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________________ test_invalid[K] ________________________________
+tests/test_tf_bytesize_param_type.py:48: in test_invalid
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_____________________________ test_invalid[1.2.3] ______________________________
+tests/test_tf_bytesize_param_type.py:48: in test_invalid
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+____________________________ test_invalid[10 KB B] _____________________________
+tests/test_tf_bytesize_param_type.py:48: in test_invalid
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+___________________________ test_negative_string[-1] ___________________________
+tests/test_tf_bytesize_param_type.py:55: in test_negative_string
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+__________________________ test_negative_string[-5K] ___________________________
+tests/test_tf_bytesize_param_type.py:55: in test_negative_string
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+________________________ test_negative_string[-0.5MiB] _________________________
+tests/test_tf_bytesize_param_type.py:55: in test_negative_string
+    result = run(click.ByteSize(), text)
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+____________________ test_int_passthrough_and_negative_int _____________________
+tests/test_tf_bytesize_param_type.py:61: in test_int_passthrough_and_negative_int
+    t = click.ByteSize()
+        ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_______________________________ test_default_int _______________________________
+tests/test_tf_bytesize_param_type.py:70: in test_default_int
+    @click.option("--size", type=click.ByteSize(), default=2048)
+                                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+________________________________ test_min_error ________________________________
+tests/test_tf_bytesize_param_type.py:80: in test_min_error
+    assert run(click.ByteSize(min=1000), "1K").exit_code == 0
+               ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+________________________________ test_max_error ________________________________
+tests/test_tf_bytesize_param_type.py:87: in test_max_error
+    assert run(click.ByteSize(max=1024), "1KiB").exit_code == 0
+               ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+____________________________ test_end_to_end_value _____________________________
+tests/test_tf_bytesize_param_type.py:94: in test_end_to_end_value
+    result = run(click.ByteSize(), "1.5MiB")
+                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+_____________________________ test_metavar_in_help _____________________________
+tests/test_tf_bytesize_param_type.py:101: in test_metavar_in_help
+    @click.option("--size", type=click.ByteSize())
+                                 ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+___________________________ test_name_and_info_dict ____________________________
+tests/test_tf_bytesize_param_type.py:110: in test_name_and_info_dict
+    t = click.ByteSize(min=1, max=10)
+        ^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: ByteSize
+=========================== short test summary info ============================
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[0-0] - Attribute...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[512-512] - Attri...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[512B-512] - Attr...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[10K-10000] - Att...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[10KB-10000] - At...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[2M-2000000] - At...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[2GB-2000000000]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1T-1000000000000]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1KiB-1024] - Att...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1Ki-1024] - Attr...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1.5MiB-1572864]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[3Gi-3221225472]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1TiB-1099511627776]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1.5K-1500] - Att...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1.5KiB-1536] - A...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[0.9-0] - Attribu...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1kib-1024] - Att...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1KIB-1024] - Att...
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[1gb-1000000000]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[  10 K -10000]
+FAILED tests/test_tf_bytesize_param_type.py::test_conversion[10   KiB-10240]
+FAILED tests/test_tf_bytesize_param_type.py::test_invalid[abc] - AttributeErr...
+FAILED tests/test_tf_bytesize_param_type.py::test_invalid[10X] - AttributeErr...
+FAILED tests/test_tf_bytesize_param_type.py::test_invalid[K] - AttributeError...
+FAILED tests/test_tf_bytesize_param_type.py::test_invalid[1.2.3] - AttributeE...
+FAILED tests/test_tf_bytesize_param_type.py::test_invalid[10 KB B] - Attribut...
+FAILED tests/test_tf_bytesize_param_type.py::test_negative_string[-1] - Attri...
+FAILED tests/test_tf_bytesize_param_type.py::test_negative_string[-5K] - Attr...
+FAILED tests/test_tf_bytesize_param_type.py::test_negative_string[-0.5MiB] - ...
+FAILED tests/test_tf_bytesize_param_type.py::test_int_passthrough_and_negative_int
+FAILED tests/test_tf_bytesize_param_type.py::test_default_int - AttributeErro...
+FAILED tests/test_tf_bytesize_param_type.py::test_min_error - AttributeError:...
+FAILED tests/test_tf_bytesize_param_type.py::test_max_error - AttributeError:...
+FAILED tests/test_tf_bytesize_param_type.py::test_end_to_end_value - Attribut...
+FAILED tests/test_tf_bytesize_param_type.py::test_metavar_in_help - Attribute...
+FAILED tests/test_tf_bytesize_param_type.py::test_name_and_info_dict - Attrib...
+36 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 20.06s

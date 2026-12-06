@@ -1,0 +1,20 @@
+{
+  "cid": "option-conflicts-with",
+  "test_file": "tests/test_tf_option_conflicts_with.py",
+  "meta": {
+    "title": "Add conflicts_with to click.Option for mutually exclusive parameters",
+    "archetype": "option-validation-rule",
+    "difficulty": "medium",
+    "summary": "Options can declare other parameters they cannot be combined with; only user-supplied values (command line, env var, prompt) count.",
+    "test_file": "tests/test_tf_option_conflicts_with.py"
+  },
+  "changed_files": [
+    "CHANGES.md",
+    "src/click/core.py",
+    "tests/test_tf_option_conflicts_with.py"
+  ],
+  "problems": [],
+  "session_id": null,
+  "cost_usd": 0.0,
+  "workdir": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\option-conflicts-with"
+}

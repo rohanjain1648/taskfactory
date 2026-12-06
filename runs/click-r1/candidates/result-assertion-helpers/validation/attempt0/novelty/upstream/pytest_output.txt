@@ -1,0 +1,37 @@
+FFFFFFFFFFF                                                              [100%]
+=================================== FAILURES ===================================
+E   AttributeError: 'Result' object has no attribute 'assert_success'
+/testbed/tests/test_tf_result_assertion_helpers.py:53: AttributeError: 'Result' object has no attribute 'assert_success'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:59: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:68: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:38: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:108: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:44: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'reraise'
+/testbed/tests/test_tf_result_assertion_helpers.py:101: AttributeError: 'Result' object has no attribute 'reraise'
+E   AttributeError: 'Result' object has no attribute 'reraise'
+/testbed/tests/test_tf_result_assertion_helpers.py:88: AttributeError: 'Result' object has no attribute 'reraise'
+E   AttributeError: 'Result' object has no attribute 'reraise'
+/testbed/tests/test_tf_result_assertion_helpers.py:96: AttributeError: 'Result' object has no attribute 'reraise'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:31: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+/testbed/tests/test_tf_result_assertion_helpers.py:81: AttributeError: 'Result' object has no attribute 'assert_exit_code'
+=========================== short test summary info ============================
+FAILED tests/test_tf_result_assertion_helpers.py::test_assert_success_failure_message
+FAILED tests/test_tf_result_assertion_helpers.py::test_empty_output - Attribu...
+FAILED tests/test_tf_result_assertion_helpers.py::test_exception_traceback_included
+FAILED tests/test_tf_result_assertion_helpers.py::test_expected_nonzero_matches
+FAILED tests/test_tf_result_assertion_helpers.py::test_methods_do_not_change_attributes
+FAILED tests/test_tf_result_assertion_helpers.py::test_mismatch_message_prefix_and_indented_output
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_ignores_system_exit
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_original_exception_and_traceback
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_returns_self_without_exception
+FAILED tests/test_tf_result_assertion_helpers.py::test_success_returns_self
+FAILED tests/test_tf_result_assertion_helpers.py::test_system_exit_has_no_exception_section
+11 failed in 0.19s

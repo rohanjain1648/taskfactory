@@ -1,0 +1,18 @@
+{
+ "exitstatus": 1,
+ "tests": {
+  "tests/test_tf_choice_descriptions_completion.py::test_case_insensitive": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_enum_choices": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_fish_output": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_info_dict": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_items_carry_help": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]": "failed",
+  "tests/test_tf_choice_descriptions_completion.py::test_zsh_output": "failed"
+ }
+}

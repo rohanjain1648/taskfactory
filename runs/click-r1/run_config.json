@@ -1,0 +1,18 @@
+{
+  "profile": "D:\\downloads\\innodata\\taskfactory\\profiles\\click.toml",
+  "runs_dir": "D:\\downloads\\innodata\\taskfactory\\runs",
+  "out": "D:\\downloads\\innodata\\taskfactory\\tasks",
+  "workspace": "D:\\downloads\\innodata\\taskfactory\\.work",
+  "run_id": "click-r1",
+  "model_ideate": "opus",
+  "model_build": "sonnet",
+  "model_review": "sonnet",
+  "max_repairs": "2",
+  "parallel": "2",
+  "mutants": "30",
+  "budget_per_call": "6.0",
+  "skip_harbor": "False",
+  "tasks": "D:\\downloads\\innodata\\taskfactory\\tasks",
+  "verbose": "False",
+  "command": "run"
+}

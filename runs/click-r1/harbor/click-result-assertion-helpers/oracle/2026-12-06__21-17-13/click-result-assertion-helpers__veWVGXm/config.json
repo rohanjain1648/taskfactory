@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-result-assertion-helpers"
+    },
+    "trial_name": "click-result-assertion-helpers__veWVGXm",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-result-assertion-helpers\\oracle\\2026-12-06__21-17-13",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "08aeece9-f90f-4fbe-b58e-39021ab60624"
+}

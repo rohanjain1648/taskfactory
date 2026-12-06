@@ -1,0 +1,47 @@
+{
+  "mutants": 30,
+  "killed": 23,
+  "survived": [
+    "m002",
+    "m005",
+    "m006",
+    "m009",
+    "m023",
+    "m028",
+    "m029"
+  ],
+  "score": 0.767,
+  "identity_ok": true,
+  "by_operator": {
+    "int_const": [
+      3,
+      3
+    ],
+    "drop_stmt": [
+      5,
+      7
+    ],
+    "str_const": [
+      5,
+      7
+    ],
+    "negate_cond": [
+      4,
+      5
+    ],
+    "cmp": [
+      2,
+      3
+    ],
+    "boolop": [
+      2,
+      3
+    ],
+    "return_none": [
+      2,
+      2
+    ]
+  },
+  "container_rc": 0,
+  "container_output": ""
+}

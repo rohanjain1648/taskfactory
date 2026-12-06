@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-choice-descriptions-completion\\nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-choice-descriptions-completion"
+        }
+    ]
+}

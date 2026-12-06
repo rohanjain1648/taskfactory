@@ -1,0 +1,199 @@
+diff --git a/CHANGES.md b/CHANGES.md
+index 9fdc700..a9c9bd1 100644
+--- a/CHANGES.md
++++ b/CHANGES.md
+@@ -1,3 +1,8 @@
++## Unreleased
++
++- Add {class}`ByteSize`, a parameter type that parses sizes such as `10K`, `1.5MiB` or
++  `2GB` into an integer number of bytes, with optional `min` and `max`.
++
+ ## Version 8.5.1
+ 
+ Released 2026-11-09
+diff --git a/docs/api.md b/docs/api.md
+index df62cf5..90567ca 100644
+--- a/docs/api.md
++++ b/docs/api.md
+@@ -256,6 +256,10 @@ classes and functions.
+ .. autoclass:: DateTime
+ ```
+ 
++```{eval-rst}
++.. autoclass:: ByteSize
++```
++
+ ```{eval-rst}
+ .. autoclass:: Tuple
+ ```
+diff --git a/docs/parameter-types.md b/docs/parameter-types.md
+index 470eb07..e087304 100644
+--- a/docs/parameter-types.md
++++ b/docs/parameter-types.md
+@@ -123,6 +123,11 @@ The supported parameter {ref}`click-api-types` are
+ - {data}`click.UUID`: A parameter that accepts UUID values. This is not automatically guessed but represented as
+   {class}`uuid.UUID`.
+ 
++```{eval-rst}
++*   .. autoclass:: ByteSize
++       :noindex:
++```
++
+ ```{eval-rst}
+ *   .. autoclass:: Choice
+        :noindex:
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..2399bb3 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -54,6 +54,7 @@ from .termui import secho as secho
+ from .termui import style as style
+ from .termui import unstyle as unstyle
+ from .types import BOOL as BOOL
++from .types import ByteSize as ByteSize
+ from .types import Choice as Choice
+ from .types import DateTime as DateTime
+ from .types import File as File
+diff --git a/src/click/types.py b/src/click/types.py
+index b6e98a9..158c2ff 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -4,6 +4,7 @@ import abc
+ import collections.abc as cabc
+ import enum
+ import os
++import re
+ import stat
+ import sys
+ import typing as t
+@@ -590,6 +591,130 @@ class DateTime(ParamType[datetime]):
+         return "DateTime"
+ 
+ 
++class ByteSizeInfoDict(ParamTypeInfoDict):
++    min: int | None
++    max: int | None
++
++
++_BYTE_SIZE_RE = re.compile(r"\s*(\d*)(?:\.(\d*))?\s*([a-z]*)\s*", re.IGNORECASE)
++
++_BYTE_SIZE_UNITS: dict[str, int] = {
++    "": 1,
++    "b": 1,
++    "k": 1000,
++    "kb": 1000,
++    "m": 1000**2,
++    "mb": 1000**2,
++    "g": 1000**3,
++    "gb": 1000**3,
++    "t": 1000**4,
++    "tb": 1000**4,
++    "ki": 1024,
++    "kib": 1024,
++    "mi": 1024**2,
++    "mib": 1024**2,
++    "gi": 1024**3,
++    "gib": 1024**3,
++    "ti": 1024**4,
++    "tib": 1024**4,
++}
++
++
++class ByteSize(ParamType[int]):
++    """Converts human-readable sizes such as ``10K``, ``1.5MiB`` or ``2GB``
++    into an integer number of bytes.
++
++    The value is a non-negative number, optionally followed by a
++    case-insensitive unit, with optional whitespace around both. Decimal
++    units (``K``, ``KB``, ``M``, ``MB``, ``G``, ``GB``, ``T``, ``TB``)
++    are powers of 1000, binary units (``Ki``, ``KiB``, ``Mi``, ``MiB``,
++    ``Gi``, ``GiB``, ``Ti``, ``TiB``) are powers of 1024, and ``B`` or no
++    unit means bytes. The result is truncated toward zero, so ``1.5K``
++    is ``1500`` and ``1.5KiB`` is ``1536``.
++
++    An ``int`` value, such as a default, is returned unchanged if it is
++    not negative.
++
++    :param min: Fail if the size is smaller than this many bytes.
++    :param max: Fail if the size is larger than this many bytes.
++
++    .. versionadded:: 8.6
++    """
++
++    name = "bytesize"
++
++    def __init__(self, min: int | None = None, max: int | None = None) -> None:
++        self.min = min
++        self.max = max
++
++    def to_info_dict(self) -> ByteSizeInfoDict:
++        info_dict = super().to_info_dict()
++        info_dict["min"] = self.min  # type: ignore[typeddict-unknown-key]
++        info_dict["max"] = self.max  # type: ignore[typeddict-unknown-key]
++        return info_dict  # type: ignore[return-value]
++
++    def get_metavar(self, param: Parameter, ctx: Context) -> str:
++        return "SIZE"
++
++    def convert(
++        self, value: t.Any, param: Parameter | None, ctx: Context | None
++    ) -> int:
++        if isinstance(value, int):
++            size = value
++        else:
++            match = _BYTE_SIZE_RE.fullmatch(str(value))
++            multiplier = (
++                _BYTE_SIZE_UNITS.get(match.group(3).lower()) if match else None
++            )
++
++            if (
++                match is None
++                or multiplier is None
++                or not (match.group(1) or match.group(2))
++            ):
++                self.fail(
++                    _("{value!r} is not a valid byte size.").format(value=value),
++                    param,
++                    ctx,
++                )
++
++            whole, frac = match.group(1), match.group(2) or ""
++            # Exact integer arithmetic, truncated toward zero.
++            size = int(whole or 0) * multiplier + (
++                int(frac or 0) * multiplier // 10 ** len(frac)
++            )
++
++        if size < 0:
++            self.fail(
++                _("{value!r} is not a valid byte size.").format(value=value),
++                param,
++                ctx,
++            )
++
++        if self.min is not None and size < self.min:
++            self.fail(
++                _("{value} is smaller than the minimum size of {min} bytes.").format(
++                    value=value, min=self.min
++                ),
++                param,
++                ctx,
++            )
++
++        if self.max is not None and size > self.max:
++            self.fail(
++                _("{value} is larger than the maximum size of {max} bytes.").format(
++                    value=value, max=self.max
++                ),
++                param,
++                ctx,
++            )
++
++        return size
++
++    def __repr__(self) -> str:
++        return "ByteSize"
++
++
+ class _NumberParamTypeBase(
+     ParamType[_ValueT_co], t.Generic[_ValueT_contra, _ValueT_co]
+ ):

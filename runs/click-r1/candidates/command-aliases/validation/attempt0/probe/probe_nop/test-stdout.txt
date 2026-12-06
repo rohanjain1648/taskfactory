@@ -1,0 +1,27 @@
+[test.sh] test runner exit code: 1
+    @cli.command(aliases=["rm", "del"])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1853: in decorator
+    cmd: Command = command(*args, **kwargs)(f)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/decorators.py:248: in decorator
+    cmd = cls(name=cmd_name, callback=f, params=params, **attrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Command.__init__() got an unexpected keyword argument 'aliases'
+=========================== short test summary info ============================
+FAILED tests/test_tf_command_aliases.py::test_aliases_stored_as_tuple - Attri...
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[remove]
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[rm]
+FAILED tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[del]
+FAILED tests/test_tf_command_aliases.py::test_get_command_and_list_commands
+FAILED tests/test_tf_command_aliases.py::test_help_lists_aliases_and_hides_hidden
+FAILED tests/test_tf_command_aliases.py::test_alias_collision_with_command_name
+FAILED tests/test_tf_command_aliases.py::test_alias_collision_with_existing_alias
+FAILED tests/test_tf_command_aliases.py::test_collision_via_decorator - TypeE...
+FAILED tests/test_tf_command_aliases.py::test_suggestion_for_alias_typo - Typ...
+FAILED tests/test_tf_command_aliases.py::test_completion_offers_canonical_names_only
+FAILED tests/test_tf_command_aliases.py::test_chain_mode_with_aliases - TypeE...
+FAILED tests/test_tf_command_aliases.py::test_usage_shows_alias_as_typed - Ty...
+FAILED tests/test_tf_command_aliases.py::test_info_dict_includes_aliases - Ty...
+14 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 20.21s
+[grade] reward=0.0 F2P 0/0 P2P 0/0

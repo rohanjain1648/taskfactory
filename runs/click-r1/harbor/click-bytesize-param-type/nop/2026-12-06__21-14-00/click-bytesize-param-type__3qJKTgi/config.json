@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-bytesize-param-type"
+    },
+    "trial_name": "click-bytesize-param-type__3qJKTgi",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-bytesize-param-type\\nop\\2026-12-06__21-14-00",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "14759885-9b36-47ba-85a1-c3419910256c"
+}

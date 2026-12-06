@@ -1,0 +1,119 @@
+diff --git a/CHANGES.md b/CHANGES.md
+index 9fdc700..569249d 100644
+--- a/CHANGES.md
++++ b/CHANGES.md
+@@ -1,3 +1,9 @@
++## Unreleased
++
++- Add a `descriptions` parameter to {class}`Choice`. Each description is shown as
++  the help text of the matching shell completion item and is included in
++  `to_info_dict()`.
++
+ ## Version 8.5.1
+ 
+ Released 2026-11-09
+diff --git a/src/click/types.py b/src/click/types.py
+index b6e98a9..37c9482 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -332,11 +332,13 @@ if t.TYPE_CHECKING:
+     class ChoiceInfoDict(ParamTypeInfoDict, t.Generic[_ValueT_co]):
+         choices: tuple[_ValueT_co, ...]
+         case_sensitive: bool
++        descriptions: dict[str, str]
+ else:
+ 
+     class ChoiceInfoDict(ParamTypeInfoDict):
+         choices: tuple[t.Any, ...]
+         case_sensitive: bool
++        descriptions: dict[str, str]
+ 
+ 
+ class Choice(ParamType[_ValueT_co], t.Generic[_ValueT_co]):
+@@ -352,6 +354,13 @@ class Choice(ParamType[_ValueT_co], t.Generic[_ValueT_co]):
+ 
+     :param case_sensitive: Set to false to make choices case
+         insensitive. Defaults to true.
++    :param descriptions: Optional mapping of choice to a description string.
++        Keys may be the original choice objects or their normalized string.
++        Descriptions are shown as the help text of shell completion items.
++        A key that matches no choice raises :exc:`ValueError`.
++
++    .. versionchanged:: 8.6.0
++        Added the ``descriptions`` parameter.
+ 
+     .. versionchanged:: 8.4.0
+         Now generic in the choice value type. Parameterize with the type of
+@@ -371,20 +380,43 @@ class Choice(ParamType[_ValueT_co], t.Generic[_ValueT_co]):
+ 
+     choices: tuple[_ValueT_co, ...]
+     case_sensitive: bool
++    descriptions: dict[str, str]
+ 
+     def __init__(
+-        self, choices: cabc.Iterable[_ValueT_co], case_sensitive: bool = True
++        self,
++        choices: cabc.Iterable[_ValueT_co],
++        case_sensitive: bool = True,
++        descriptions: cabc.Mapping[t.Any, str] | None = None,
+     ) -> None:
+         self.choices = tuple(choices)
+         self.case_sensitive = case_sensitive
++        self.descriptions = {}
++
++        if descriptions:
++            normalized = self._normalized_mapping()
++            names = set(normalized.values())
++            for key, description in descriptions.items():
++                if key in normalized:
++                    name = normalized[key]
++                elif key in names:
++                    name = key
++                else:
++                    raise ValueError(f"Description given for unknown choice {key!r}.")
++                self.descriptions[name] = description
+ 
+     def to_info_dict(self) -> ChoiceInfoDict[_ValueT_co]:
+-        return {
++        info: ChoiceInfoDict[_ValueT_co] = {
+             "choices": self.choices,
+             "case_sensitive": self.case_sensitive,
+             **super().to_info_dict(),
+         }
+ 
++        # Only reported when set, so the info dict of a plain Choice is unchanged.
++        if self.descriptions:
++            info["descriptions"] = dict(self.descriptions)
++
++        return info
++
+     def _normalized_mapping(
+         self, ctx: Context | None = None
+     ) -> cabc.Mapping[_ValueT_co, str]:
+@@ -505,14 +537,22 @@ class Choice(ParamType[_ValueT_co], t.Generic[_ValueT_co]):
+         """
+         from click.shell_completion import CompletionItem
+ 
+-        str_choices = [self.normalize_choice(choice, ctx) for choice in self.choices]
++        str_choices = [
++            (
++                self.normalize_choice(choice, ctx),
++                self.descriptions.get(self.normalize_choice(choice, None)),
++            )
++            for choice in self.choices
++        ]
+         if self.case_sensitive:
+-            matched = (c for c in str_choices if c.startswith(incomplete))
++            matched = [(c, h) for c, h in str_choices if c.startswith(incomplete)]
+         else:
+             incomplete = incomplete.lower()
+-            matched = (c for c in str_choices if c.lower().startswith(incomplete))
++            matched = [
++                (c, h) for c, h in str_choices if c.lower().startswith(incomplete)
++            ]
+ 
+-        return [CompletionItem(c) for c in matched]
++        return [CompletionItem(c, help=h) for c, h in matched]
+ 
+ 
+ class DateTimeInfoDict(ParamTypeInfoDict):

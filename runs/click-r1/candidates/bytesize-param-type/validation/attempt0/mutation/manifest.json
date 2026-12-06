@@ -1,0 +1,199 @@
+{
+  "workdir": "/testbed",
+  "test_dir": "tests",
+  "f2p": [
+    "tests/test_tf_bytesize_param_type.py::test_conversion[  10 K -10000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[0-0]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[0.9-0]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1.5K-1500]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1.5KiB-1536]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1.5MiB-1572864]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[10   KiB-10240]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[10K-10000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[10KB-10000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1KIB-1024]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1Ki-1024]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1KiB-1024]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1T-1000000000000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1TiB-1099511627776]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1gb-1000000000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[1kib-1024]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[2GB-2000000000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[2M-2000000]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[3Gi-3221225472]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[512-512]",
+    "tests/test_tf_bytesize_param_type.py::test_conversion[512B-512]",
+    "tests/test_tf_bytesize_param_type.py::test_default_int",
+    "tests/test_tf_bytesize_param_type.py::test_end_to_end_value",
+    "tests/test_tf_bytesize_param_type.py::test_int_passthrough_and_negative_int",
+    "tests/test_tf_bytesize_param_type.py::test_invalid[1.2.3]",
+    "tests/test_tf_bytesize_param_type.py::test_invalid[10 KB B]",
+    "tests/test_tf_bytesize_param_type.py::test_invalid[10X]",
+    "tests/test_tf_bytesize_param_type.py::test_invalid[K]",
+    "tests/test_tf_bytesize_param_type.py::test_invalid[abc]",
+    "tests/test_tf_bytesize_param_type.py::test_max_error",
+    "tests/test_tf_bytesize_param_type.py::test_metavar_in_help",
+    "tests/test_tf_bytesize_param_type.py::test_min_error",
+    "tests/test_tf_bytesize_param_type.py::test_name_and_info_dict",
+    "tests/test_tf_bytesize_param_type.py::test_negative_string[-0.5MiB]",
+    "tests/test_tf_bytesize_param_type.py::test_negative_string[-1]",
+    "tests/test_tf_bytesize_param_type.py::test_negative_string[-5K]"
+  ],
+  "mutants": {
+    "m000": {
+      "file": "src/click/types.py",
+      "path": "m000/src/click/types.py",
+      "op": "str_const"
+    },
+    "m001": {
+      "file": "src/click/types.py",
+      "path": "m001/src/click/types.py",
+      "op": "int_const"
+    },
+    "m002": {
+      "file": "src/click/types.py",
+      "path": "m002/src/click/types.py",
+      "op": "int_const"
+    },
+    "m003": {
+      "file": "src/click/types.py",
+      "path": "m003/src/click/types.py",
+      "op": "int_const"
+    },
+    "m004": {
+      "file": "src/click/types.py",
+      "path": "m004/src/click/types.py",
+      "op": "str_const"
+    },
+    "m005": {
+      "file": "src/click/types.py",
+      "path": "m005/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m006": {
+      "file": "src/click/types.py",
+      "path": "m006/src/click/types.py",
+      "op": "int_const"
+    },
+    "m007": {
+      "file": "src/click/types.py",
+      "path": "m007/src/click/types.py",
+      "op": "int_const"
+    },
+    "m008": {
+      "file": "src/click/types.py",
+      "path": "m008/src/click/types.py",
+      "op": "int_const"
+    },
+    "m009": {
+      "file": "src/click/types.py",
+      "path": "m009/src/click/types.py",
+      "op": "int_const"
+    },
+    "m010": {
+      "file": "src/click/types.py",
+      "path": "m010/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m011": {
+      "file": "src/click/types.py",
+      "path": "m011/src/click/types.py",
+      "op": "str_const"
+    },
+    "m012": {
+      "file": "src/click/types.py",
+      "path": "m012/src/click/types.py",
+      "op": "boolop"
+    },
+    "m013": {
+      "file": "src/click/types.py",
+      "path": "m013/src/click/types.py",
+      "op": "int_const"
+    },
+    "m014": {
+      "file": "src/click/types.py",
+      "path": "m014/src/click/types.py",
+      "op": "binop"
+    },
+    "m015": {
+      "file": "src/click/types.py",
+      "path": "m015/src/click/types.py",
+      "op": "int_const"
+    },
+    "m016": {
+      "file": "src/click/types.py",
+      "path": "m016/src/click/types.py",
+      "op": "int_const"
+    },
+    "m017": {
+      "file": "src/click/types.py",
+      "path": "m017/src/click/types.py",
+      "op": "return_none"
+    },
+    "m018": {
+      "file": "src/click/types.py",
+      "path": "m018/src/click/types.py",
+      "op": "str_const"
+    },
+    "m019": {
+      "file": "src/click/types.py",
+      "path": "m019/src/click/types.py",
+      "op": "binop"
+    },
+    "m020": {
+      "file": "src/click/types.py",
+      "path": "m020/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m021": {
+      "file": "src/click/types.py",
+      "path": "m021/src/click/types.py",
+      "op": "int_const"
+    },
+    "m022": {
+      "file": "src/click/types.py",
+      "path": "m022/src/click/types.py",
+      "op": "cmp"
+    },
+    "m023": {
+      "file": "src/click/types.py",
+      "path": "m023/src/click/types.py",
+      "op": "int_const"
+    },
+    "m024": {
+      "file": "src/click/types.py",
+      "path": "m024/src/click/types.py",
+      "op": "int_const"
+    },
+    "m025": {
+      "file": "src/click/types.py",
+      "path": "m025/src/click/types.py",
+      "op": "return_none"
+    },
+    "m026": {
+      "file": "src/click/types.py",
+      "path": "m026/src/click/types.py",
+      "op": "int_const"
+    },
+    "m027": {
+      "file": "src/click/types.py",
+      "path": "m027/src/click/types.py",
+      "op": "int_const"
+    },
+    "m028": {
+      "file": "src/click/types.py",
+      "path": "m028/src/click/types.py",
+      "op": "int_const"
+    },
+    "m029": {
+      "file": "src/click/types.py",
+      "path": "m029/src/click/types.py",
+      "op": "int_const"
+    },
+    "identity::src/click/types.py": {
+      "file": "src/click/types.py",
+      "path": "identity/src/click/types.py",
+      "op": "identity"
+    }
+  }
+}

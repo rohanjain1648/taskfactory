@@ -1,0 +1,26 @@
+  1/1 Mean: 0.000 ---------------------------------------- 0:00:22 0:00:00
+adhoc • nop
+┌────────┬────────────┬───────┐
+│ Trials │ Exceptions │  Mean │
+├────────┼────────────┼───────┤
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┌────────┬───────┐
+│ Reward │ Count │
+├────────┼───────┤
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 22s
+Results written to 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-result-assertion-h
+elpers\nop\2026-12-06__21-16-37\result.json
+Inspect results by running `harbor view 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-result-assertion-h
+elpers\nop`
+Share results by running `harbor upload 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-result-assertion-h
+elpers\nop\2026-12-06__21-16-37`
+

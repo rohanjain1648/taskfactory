@@ -1,0 +1,104 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+....................................sssssssssssssssssssss............... [ 64%]
+...ss................................................................... [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+.......s...........FFFFFFFFFFF.......................................... [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 99%]
+......................                                                   [100%]
+=================================== FAILURES ===================================
+__________________________ test_success_returns_self ___________________________
+tests/test_tf_result_assertion_helpers.py:31: in test_success_returns_self
+    assert r.assert_exit_code() is r
+           ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+________________________ test_expected_nonzero_matches _________________________
+tests/test_tf_result_assertion_helpers.py:38: in test_expected_nonzero_matches
+    assert r.assert_exit_code(3) is r
+           ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+_______________ test_mismatch_message_prefix_and_indented_output _______________
+tests/test_tf_result_assertion_helpers.py:44: in test_mismatch_message_prefix_and_indented_output
+    r.assert_exit_code()
+    ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+_____________________ test_assert_success_failure_message ______________________
+tests/test_tf_result_assertion_helpers.py:53: in test_assert_success_failure_message
+    run("exit3").assert_success()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_success'
+______________________________ test_empty_output _______________________________
+tests/test_tf_result_assertion_helpers.py:59: in test_empty_output
+    run("silent3").assert_exit_code(0)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+______________________ test_exception_traceback_included _______________________
+tests/test_tf_result_assertion_helpers.py:68: in test_exception_traceback_included
+    r.assert_exit_code(0)
+    ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+__________________ test_system_exit_has_no_exception_section ___________________
+tests/test_tf_result_assertion_helpers.py:81: in test_system_exit_has_no_exception_section
+    r.assert_exit_code(1)
+    ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+________________ test_reraise_original_exception_and_traceback _________________
+tests/test_tf_result_assertion_helpers.py:88: in test_reraise_original_exception_and_traceback
+    r.reraise()
+    ^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'reraise'
+_________________ test_reraise_returns_self_without_exception __________________
+tests/test_tf_result_assertion_helpers.py:96: in test_reraise_returns_self_without_exception
+    assert r.reraise() is r
+           ^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'reraise'
+_______________________ test_reraise_ignores_system_exit _______________________
+tests/test_tf_result_assertion_helpers.py:101: in test_reraise_ignores_system_exit
+    assert r.reraise() is r
+           ^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'reraise'
+____________________ test_methods_do_not_change_attributes _____________________
+tests/test_tf_result_assertion_helpers.py:108: in test_methods_do_not_change_attributes
+    r.assert_exit_code(5)
+    ^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Result' object has no attribute 'assert_exit_code'
+=========================== short test summary info ============================
+FAILED tests/test_tf_result_assertion_helpers.py::test_success_returns_self
+FAILED tests/test_tf_result_assertion_helpers.py::test_expected_nonzero_matches
+FAILED tests/test_tf_result_assertion_helpers.py::test_mismatch_message_prefix_and_indented_output
+FAILED tests/test_tf_result_assertion_helpers.py::test_assert_success_failure_message
+FAILED tests/test_tf_result_assertion_helpers.py::test_empty_output - Attribu...
+FAILED tests/test_tf_result_assertion_helpers.py::test_exception_traceback_included
+FAILED tests/test_tf_result_assertion_helpers.py::test_system_exit_has_no_exception_section
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_original_exception_and_traceback
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_returns_self_without_exception
+FAILED tests/test_tf_result_assertion_helpers.py::test_reraise_ignores_system_exit
+FAILED tests/test_tf_result_assertion_helpers.py::test_methods_do_not_change_attributes
+11 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 15.51s

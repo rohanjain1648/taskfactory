@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-06__21-15-19",
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-command-aliases\\nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-command-aliases"
+        }
+    ]
+}

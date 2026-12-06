@@ -1,0 +1,141 @@
+{
+  "workdir": "/testbed",
+  "test_dir": "tests",
+  "f2p": [
+    "tests/test_tf_choice_descriptions_completion.py::test_case_insensitive",
+    "tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default",
+    "tests/test_tf_choice_descriptions_completion.py::test_enum_choices",
+    "tests/test_tf_choice_descriptions_completion.py::test_fish_output",
+    "tests/test_tf_choice_descriptions_completion.py::test_info_dict",
+    "tests/test_tf_choice_descriptions_completion.py::test_items_carry_help",
+    "tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key",
+    "tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]",
+    "tests/test_tf_choice_descriptions_completion.py::test_zsh_output"
+  ],
+  "mutants": {
+    "m000": {
+      "file": "src/click/types.py",
+      "path": "m000/src/click/types.py",
+      "op": "cmp"
+    },
+    "m001": {
+      "file": "src/click/types.py",
+      "path": "m001/src/click/types.py",
+      "op": "negate_cond"
+    },
+    "m002": {
+      "file": "src/click/types.py",
+      "path": "m002/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m003": {
+      "file": "src/click/types.py",
+      "path": "m003/src/click/types.py",
+      "op": "cmp"
+    },
+    "m004": {
+      "file": "src/click/types.py",
+      "path": "m004/src/click/types.py",
+      "op": "str_const"
+    },
+    "m005": {
+      "file": "src/click/types.py",
+      "path": "m005/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m006": {
+      "file": "src/click/types.py",
+      "path": "m006/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m007": {
+      "file": "src/click/types.py",
+      "path": "m007/src/click/types.py",
+      "op": "return_none"
+    },
+    "m008": {
+      "file": "src/click/types.py",
+      "path": "m008/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m009": {
+      "file": "src/click/types.py",
+      "path": "m009/src/click/types.py",
+      "op": "negate_cond"
+    },
+    "m010": {
+      "file": "src/click/types.py",
+      "path": "m010/src/click/types.py",
+      "op": "negate_cond"
+    },
+    "m011": {
+      "file": "src/click/types.py",
+      "path": "m011/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m012": {
+      "file": "src/click/types.py",
+      "path": "m012/src/click/types.py",
+      "op": "return_none"
+    },
+    "m013": {
+      "file": "src/click/types.py",
+      "path": "m013/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m014": {
+      "file": "src/click/types.py",
+      "path": "m014/src/click/types.py",
+      "op": "str_const"
+    },
+    "m015": {
+      "file": "src/click/types.py",
+      "path": "m015/src/click/types.py",
+      "op": "negate_cond"
+    },
+    "m016": {
+      "file": "src/click/types.py",
+      "path": "m016/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m017": {
+      "file": "src/click/types.py",
+      "path": "m017/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m018": {
+      "file": "src/click/types.py",
+      "path": "m018/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m019": {
+      "file": "src/click/types.py",
+      "path": "m019/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "m020": {
+      "file": "src/click/types.py",
+      "path": "m020/src/click/types.py",
+      "op": "str_const"
+    },
+    "m021": {
+      "file": "src/click/types.py",
+      "path": "m021/src/click/types.py",
+      "op": "bool_const"
+    },
+    "m022": {
+      "file": "src/click/types.py",
+      "path": "m022/src/click/types.py",
+      "op": "drop_stmt"
+    },
+    "identity::src/click/types.py": {
+      "file": "src/click/types.py",
+      "path": "identity/src/click/types.py",
+      "op": "identity"
+    }
+  }
+}

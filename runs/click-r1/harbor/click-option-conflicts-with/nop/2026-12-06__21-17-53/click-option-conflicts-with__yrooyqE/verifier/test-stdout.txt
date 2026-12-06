@@ -1,0 +1,42 @@
+[test.sh] test runner exit code: 1
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+________________________________ test_info_dict ________________________________
+tests/test_tf_option_conflicts_with.py:123: in test_info_dict
+    opt = click.Option(["--json"], conflicts_with="yaml")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:3004: in __init__
+    super().__init__(
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+=========================== short test summary info ============================
+FAILED tests/test_tf_option_conflicts_with.py::test_both_given_errors - TypeE...
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]
+FAILED tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute
+FAILED tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side
+FAILED tests/test_tf_option_conflicts_with.py::test_both_declare_single_error
+FAILED tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok
+FAILED tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error
+FAILED tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error
+FAILED tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied
+FAILED tests/test_tf_option_conflicts_with.py::test_info_dict - TypeError: Pa...
+15 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 10.60s
+[grade] reward=0.0 F2P 0/15 P2P 2434/2434
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_both_declare_single_error
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_both_given_errors
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_info_dict
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side
+[grade]   F2P not passing: tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error

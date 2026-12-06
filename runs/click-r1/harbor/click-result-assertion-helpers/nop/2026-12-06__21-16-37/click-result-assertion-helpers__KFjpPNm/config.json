@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-result-assertion-helpers"
+    },
+    "trial_name": "click-result-assertion-helpers__KFjpPNm",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-result-assertion-helpers\\nop\\2026-12-06__21-16-37",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "4b440cc6-a1b0-46da-bd5a-5261742985a4"
+}

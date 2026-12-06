@@ -1,0 +1,26 @@
+  1/1 Mean: 0.000 ---------------------------------------- 0:00:25 0:00:00
+adhoc • nop
+┌────────┬────────────┬───────┐
+│ Trials │ Exceptions │  Mean │
+├────────┼────────────┼───────┤
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┌────────┬───────┐
+│ Reward │ Count │
+├────────┼───────┤
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 26s
+Results written to 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-bytesize-param-typ
+e\nop\2026-12-06__21-14-00\result.json
+Inspect results by running `harbor view 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-bytesize-param-typ
+e\nop`
+Share results by running `harbor upload 
+D:\downloads\innodata\taskfactory\runs\click-r1\harbor\click-bytesize-param-typ
+e\nop\2026-12-06__21-14-00`
+

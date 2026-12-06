@@ -1,0 +1,16 @@
+[
+  "tests/test_tf_command_aliases.py::test_alias_collision_with_command_name",
+  "tests/test_tf_command_aliases.py::test_alias_collision_with_existing_alias",
+  "tests/test_tf_command_aliases.py::test_aliases_stored_as_tuple",
+  "tests/test_tf_command_aliases.py::test_chain_mode_with_aliases",
+  "tests/test_tf_command_aliases.py::test_collision_via_decorator",
+  "tests/test_tf_command_aliases.py::test_completion_offers_canonical_names_only",
+  "tests/test_tf_command_aliases.py::test_get_command_and_list_commands",
+  "tests/test_tf_command_aliases.py::test_help_lists_aliases_and_hides_hidden",
+  "tests/test_tf_command_aliases.py::test_info_dict_includes_aliases",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[del]",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[remove]",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[rm]",
+  "tests/test_tf_command_aliases.py::test_suggestion_for_alias_typo",
+  "tests/test_tf_command_aliases.py::test_usage_shows_alias_as_typed"
+]

@@ -1,0 +1,9 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "base_ref": "8.5.1",
+  "image": "taskfactory/click:cf19179e8e2f-2a536d09",
+  "upstream_ref": "main",
+  "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "upstream_image": "taskfactory/click:08b803cf32ce-0cbd2f3d",
+  "harbor_version": "0.25.0"
+}

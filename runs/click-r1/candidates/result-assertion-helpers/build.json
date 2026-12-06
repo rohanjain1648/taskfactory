@@ -1,0 +1,21 @@
+{
+  "cid": "result-assertion-helpers",
+  "test_file": "tests/test_tf_result_assertion_helpers.py",
+  "meta": {
+    "title": "Add assertion helpers to click.testing.Result",
+    "archetype": "testing-utilities",
+    "difficulty": "easy",
+    "summary": "Add Result.assert_exit_code(), assert_success() and reraise() that report captured output and tracebacks on failure.",
+    "test_file": "tests/test_tf_result_assertion_helpers.py"
+  },
+  "changed_files": [
+    "CHANGES.md",
+    "docs/testing.md",
+    "src/click/testing.py",
+    "tests/test_tf_result_assertion_helpers.py"
+  ],
+  "problems": [],
+  "session_id": null,
+  "cost_usd": 0.0,
+  "workdir": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\result-assertion-helpers"
+}

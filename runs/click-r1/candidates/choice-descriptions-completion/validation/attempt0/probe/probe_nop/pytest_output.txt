@@ -1,0 +1,111 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+................................x....................................... [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+....................................sssssssssssssssssssss............... [ 64%]
+...ss................................................................... [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+.......s...........FFFFFFFFFFFFF........................................ [ 75%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 99%]
+........................                                                 [100%]
+=================================== FAILURES ===================================
+____________________________ test_items_carry_help _____________________________
+tests/test_tf_choice_descriptions_completion.py:28: in test_items_carry_help
+    choice = click.Choice(
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+________________________ test_prefix_matching_unchanged ________________________
+tests/test_tf_choice_descriptions_completion.py:39: in test_prefix_matching_unchanged
+    choice = click.Choice(["fast", "slow"], descriptions={"fast": "Quick"})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+___________________ test_descriptions_attribute_and_default ____________________
+tests/test_tf_choice_descriptions_completion.py:45: in test_descriptions_attribute_and_default
+    assert click.Choice(["a"]).descriptions == {}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Choice' object has no attribute 'descriptions'
+______________________________ test_enum_choices _______________________________
+tests/test_tf_choice_descriptions_completion.py:56: in test_enum_choices
+    choice = click.Choice(Color, descriptions={Color.RED: "Warm", "BLUE": "Cold"})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+___________________________ test_non_str_choice_key ____________________________
+tests/test_tf_choice_descriptions_completion.py:65: in test_non_str_choice_key
+    choice = click.Choice([1, 2], descriptions={1: "one"})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+____________________________ test_case_insensitive _____________________________
+tests/test_tf_choice_descriptions_completion.py:70: in test_case_insensitive
+    choice = click.Choice(
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+________________________ test_unknown_key_raises[nope] _________________________
+tests/test_tf_choice_descriptions_completion.py:81: in test_unknown_key_raises
+    click.Choice(["a", "b"], descriptions={"a": "ok", key: "bad"})
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+__________________________ test_unknown_key_raises[3] __________________________
+tests/test_tf_choice_descriptions_completion.py:81: in test_unknown_key_raises
+    click.Choice(["a", "b"], descriptions={"a": "ok", key: "bad"})
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+________________________ test_unknown_key_raises[None] _________________________
+tests/test_tf_choice_descriptions_completion.py:81: in test_unknown_key_raises
+    click.Choice(["a", "b"], descriptions={"a": "ok", key: "bad"})
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+_______________________________ test_zsh_output ________________________________
+tests/test_tf_choice_descriptions_completion.py:86: in test_zsh_output
+    cli = _cli(click.Choice(["fast", "slow"], descriptions={"fast": "Quick"}))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+_______________________________ test_fish_output _______________________________
+tests/test_tf_choice_descriptions_completion.py:94: in test_fish_output
+    cli = _cli(click.Choice(["fast", "slow"], descriptions={"fast": "Quick"}))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+________________________________ test_info_dict ________________________________
+tests/test_tf_choice_descriptions_completion.py:102: in test_info_dict
+    info = click.Choice(["a", "b"], descriptions={"a": "Ay"}).to_info_dict()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+____________________ test_conversion_and_messages_unchanged ____________________
+tests/test_tf_choice_descriptions_completion.py:110: in test_conversion_and_messages_unchanged
+    described = click.Choice(["a", "b"], descriptions={"a": "Ay"})
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+=========================== short test summary info ============================
+FAILED tests/test_tf_choice_descriptions_completion.py::test_items_carry_help
+FAILED tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged
+FAILED tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default
+FAILED tests/test_tf_choice_descriptions_completion.py::test_enum_choices - T...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key
+FAILED tests/test_tf_choice_descriptions_completion.py::test_case_insensitive
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_zsh_output - Typ...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_fish_output - Ty...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_info_dict - Type...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged
+13 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 14.21s

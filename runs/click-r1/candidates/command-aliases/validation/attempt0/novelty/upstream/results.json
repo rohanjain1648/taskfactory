@@ -1,0 +1,19 @@
+{
+ "exitstatus": 1,
+ "tests": {
+  "tests/test_tf_command_aliases.py::test_alias_collision_with_command_name": "failed",
+  "tests/test_tf_command_aliases.py::test_alias_collision_with_existing_alias": "failed",
+  "tests/test_tf_command_aliases.py::test_aliases_stored_as_tuple": "failed",
+  "tests/test_tf_command_aliases.py::test_chain_mode_with_aliases": "failed",
+  "tests/test_tf_command_aliases.py::test_collision_via_decorator": "failed",
+  "tests/test_tf_command_aliases.py::test_completion_offers_canonical_names_only": "failed",
+  "tests/test_tf_command_aliases.py::test_get_command_and_list_commands": "failed",
+  "tests/test_tf_command_aliases.py::test_help_lists_aliases_and_hides_hidden": "failed",
+  "tests/test_tf_command_aliases.py::test_info_dict_includes_aliases": "failed",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[del]": "failed",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[remove]": "failed",
+  "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[rm]": "failed",
+  "tests/test_tf_command_aliases.py::test_suggestion_for_alias_typo": "failed",
+  "tests/test_tf_command_aliases.py::test_usage_shows_alias_as_typed": "failed"
+ }
+}

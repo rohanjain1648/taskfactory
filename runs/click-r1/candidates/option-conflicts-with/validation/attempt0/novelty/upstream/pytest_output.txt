@@ -1,0 +1,49 @@
+FFFFFFFFFFFFFFF                                                          [100%]
+=================================== FAILURES ===================================
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+E   TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+/testbed/src/click/core.py:3154: TypeError: Parameter.__init__() got an unexpected keyword argument 'conflicts_with'
+=========================== short test summary info ============================
+FAILED tests/test_tf_option_conflicts_with.py::test_both_declare_single_error
+FAILED tests/test_tf_option_conflicts_with.py::test_both_given_errors - TypeE...
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok
+FAILED tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict
+FAILED tests/test_tf_option_conflicts_with.py::test_info_dict - TypeError: Pa...
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]
+FAILED tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]
+FAILED tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied
+FAILED tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error
+FAILED tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute
+FAILED tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side
+FAILED tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error
+15 failed in 0.16s

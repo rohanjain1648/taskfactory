@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "problems": [],
+  "f2p": [
+    "tests/test_tf_command_aliases.py::test_alias_collision_with_command_name",
+    "tests/test_tf_command_aliases.py::test_alias_collision_with_existing_alias",
+    "tests/test_tf_command_aliases.py::test_aliases_stored_as_tuple",
+    "tests/test_tf_command_aliases.py::test_chain_mode_with_aliases",
+    "tests/test_tf_command_aliases.py::test_collision_via_decorator",
+    "tests/test_tf_command_aliases.py::test_completion_offers_canonical_names_only",
+    "tests/test_tf_command_aliases.py::test_get_command_and_list_commands",
+    "tests/test_tf_command_aliases.py::test_help_lists_aliases_and_hides_hidden",
+    "tests/test_tf_command_aliases.py::test_info_dict_includes_aliases",
+    "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[del]",
+    "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[remove]",
+    "tests/test_tf_command_aliases.py::test_invoke_by_canonical_and_alias[rm]",
+    "tests/test_tf_command_aliases.py::test_suggestion_for_alias_typo",
+    "tests/test_tf_command_aliases.py::test_usage_shows_alias_as_typed"
+  ],
+  "p2p_count": 2434,
+  "compat_tests": [],
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 14,
+    "sim_nop_reward": 0.0,
+    "sim_oracle_reward": 1.0,
+    "sim_oracle_rerun_reward": 1.0,
+    "flaky_tests": 0,
+    "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "upstream_f2p_passing": 0,
+    "upstream_f2p_total": 14,
+    "review_clarity": 4,
+    "review_realism": 4,
+    "review_difficulty": "medium",
+    "mutation_score": 0.833,
+    "mutants": 30,
+    "mutants_killed": 25
+  }
+}

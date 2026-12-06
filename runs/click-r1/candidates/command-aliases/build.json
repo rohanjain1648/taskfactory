@@ -1,0 +1,21 @@
+{
+  "cid": "command-aliases",
+  "test_file": "tests/test_tf_command_aliases.py",
+  "meta": {
+    "title": "Support aliases for subcommands in groups",
+    "archetype": "decorators-and-api",
+    "difficulty": "medium",
+    "summary": "Add Command(aliases=...) so groups resolve, list, suggest and validate subcommand aliases.",
+    "test_file": "tests/test_tf_command_aliases.py"
+  },
+  "changed_files": [
+    "CHANGES.md",
+    "docs/commands-and-groups.md",
+    "src/click/core.py",
+    "tests/test_tf_command_aliases.py"
+  ],
+  "problems": [],
+  "session_id": null,
+  "cost_usd": 0.0,
+  "workdir": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\command-aliases"
+}

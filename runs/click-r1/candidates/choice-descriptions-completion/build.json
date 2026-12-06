@@ -1,0 +1,20 @@
+{
+  "cid": "choice-descriptions-completion",
+  "test_file": "tests/test_tf_choice_descriptions_completion.py",
+  "meta": {
+    "title": "Let Choice carry per-value descriptions shown in shell completion",
+    "archetype": "shell-completion",
+    "difficulty": "easy",
+    "summary": "Add a descriptions mapping to click.Choice whose entries become the help text of CompletionItems (zsh/fish/PowerShell) and appear in to_info_dict.",
+    "test_file": "tests/test_tf_choice_descriptions_completion.py"
+  },
+  "changed_files": [
+    "CHANGES.md",
+    "src/click/types.py",
+    "tests/test_tf_choice_descriptions_completion.py"
+  ],
+  "problems": [],
+  "session_id": null,
+  "cost_usd": 0.0,
+  "workdir": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\choice-descriptions-completion"
+}

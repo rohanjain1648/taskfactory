@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-option-conflicts-with"
+    },
+    "trial_name": "click-option-conflicts-with__DxhK5t7",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-option-conflicts-with\\oracle\\2026-12-06__21-18-30",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "cd890386-10ba-4cc7-b106-8447a99a2eba"
+}

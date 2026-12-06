@@ -1,0 +1,178 @@
+{
+  "workdir": "/testbed",
+  "test_dir": "tests",
+  "f2p": [
+    "tests/test_tf_option_conflicts_with.py::test_both_declare_single_error",
+    "tests/test_tf_option_conflicts_with.py::test_both_given_errors",
+    "tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict",
+    "tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok",
+    "tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict",
+    "tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict",
+    "tests/test_tf_option_conflicts_with.py::test_info_dict",
+    "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]",
+    "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]",
+    "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]",
+    "tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied",
+    "tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error",
+    "tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute",
+    "tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side",
+    "tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error"
+  ],
+  "mutants": {
+    "m000": {
+      "file": "src/click/core.py",
+      "path": "m000/src/click/core.py",
+      "op": "negate_cond"
+    },
+    "m001": {
+      "file": "src/click/core.py",
+      "path": "m001/src/click/core.py",
+      "op": "drop_not"
+    },
+    "m002": {
+      "file": "src/click/core.py",
+      "path": "m002/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m003": {
+      "file": "src/click/core.py",
+      "path": "m003/src/click/core.py",
+      "op": "boolop"
+    },
+    "m004": {
+      "file": "src/click/core.py",
+      "path": "m004/src/click/core.py",
+      "op": "cmp"
+    },
+    "m005": {
+      "file": "src/click/core.py",
+      "path": "m005/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m006": {
+      "file": "src/click/core.py",
+      "path": "m006/src/click/core.py",
+      "op": "str_const"
+    },
+    "m007": {
+      "file": "src/click/core.py",
+      "path": "m007/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m008": {
+      "file": "src/click/core.py",
+      "path": "m008/src/click/core.py",
+      "op": "cmp"
+    },
+    "m009": {
+      "file": "src/click/core.py",
+      "path": "m009/src/click/core.py",
+      "op": "boolop"
+    },
+    "m010": {
+      "file": "src/click/core.py",
+      "path": "m010/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m011": {
+      "file": "src/click/core.py",
+      "path": "m011/src/click/core.py",
+      "op": "str_const"
+    },
+    "m012": {
+      "file": "src/click/core.py",
+      "path": "m012/src/click/core.py",
+      "op": "negate_cond"
+    },
+    "m013": {
+      "file": "src/click/core.py",
+      "path": "m013/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m014": {
+      "file": "src/click/core.py",
+      "path": "m014/src/click/core.py",
+      "op": "return_none"
+    },
+    "m015": {
+      "file": "src/click/core.py",
+      "path": "m015/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m016": {
+      "file": "src/click/core.py",
+      "path": "m016/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m017": {
+      "file": "src/click/core.py",
+      "path": "m017/src/click/core.py",
+      "op": "negate_cond"
+    },
+    "m018": {
+      "file": "src/click/core.py",
+      "path": "m018/src/click/core.py",
+      "op": "return_none"
+    },
+    "m019": {
+      "file": "src/click/core.py",
+      "path": "m019/src/click/core.py",
+      "op": "drop_not"
+    },
+    "m020": {
+      "file": "src/click/core.py",
+      "path": "m020/src/click/core.py",
+      "op": "str_const"
+    },
+    "m021": {
+      "file": "src/click/core.py",
+      "path": "m021/src/click/core.py",
+      "op": "str_const"
+    },
+    "m022": {
+      "file": "src/click/core.py",
+      "path": "m022/src/click/core.py",
+      "op": "str_const"
+    },
+    "m023": {
+      "file": "src/click/core.py",
+      "path": "m023/src/click/core.py",
+      "op": "int_const"
+    },
+    "m024": {
+      "file": "src/click/core.py",
+      "path": "m024/src/click/core.py",
+      "op": "str_const"
+    },
+    "m025": {
+      "file": "src/click/core.py",
+      "path": "m025/src/click/core.py",
+      "op": "str_const"
+    },
+    "m026": {
+      "file": "src/click/core.py",
+      "path": "m026/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "m027": {
+      "file": "src/click/core.py",
+      "path": "m027/src/click/core.py",
+      "op": "negate_cond"
+    },
+    "m028": {
+      "file": "src/click/core.py",
+      "path": "m028/src/click/core.py",
+      "op": "int_const"
+    },
+    "m029": {
+      "file": "src/click/core.py",
+      "path": "m029/src/click/core.py",
+      "op": "drop_stmt"
+    },
+    "identity::src/click/core.py": {
+      "file": "src/click/core.py",
+      "path": "identity/src/click/core.py",
+      "op": "identity"
+    }
+  }
+}

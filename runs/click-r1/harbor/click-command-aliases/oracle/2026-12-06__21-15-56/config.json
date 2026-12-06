@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__21-15-56",
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-command-aliases\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-command-aliases"
+        }
+    ]
+}

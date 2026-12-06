@@ -1,0 +1,26 @@
+{
+  "stage": "repair1-choice-descriptions-completion",
+  "model": "sonnet",
+  "cwd": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\choice-descriptions-completion",
+  "tools": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Edit",
+    "Write",
+    "Bash(python tf_test.py:*)",
+    "Bash(git diff:*)",
+    "Bash(git status:*)"
+  ],
+  "max_turns": 80,
+  "resume": "1c5a4e4a-56da-4a98-879f-33ca797ba9b8",
+  "prompt": "The task factory validated your work in a clean Docker container and found problems.\nFix them (edit implementation, tests or instruction as needed; keep all deliverables consistent), re-run\n`python tf_test.py ...` to confirm, then reply with a short summary.\n\nProblems:\n- the implementation breaks existing tests (must stay backwards compatible): tests/test_info_dict.py::test_parameter[Choice ParamType]\n",
+  "result": "The full suite now passes (2447 passed, 24 skipped, 1 xfailed), including `test_info_dict.py::test_parameter[Choice ParamType]`.\n\n- **Fix:** `Choice.to_info_dict()` only adds `\"descriptions\"` when descriptions were given. A plain `Choice` therefore has the same info dict as before. This changes the original spec, which asked for an empty dict when there are none, because that conflicts with the existing test.\n- **Tests:** the info-dict test now checks that the key is absent when no descriptions are given.\n- **Instruction:** requirement 7 in `.taskfactory/instruction.md` states the omit-when-empty rule. I also cleaned up the confusing key-normalization sentence in requirement 2.",
+  "session_id": "1c5a4e4a-56da-4a98-879f-33ca797ba9b8",
+  "cost_usd": 0.30177370000000003,
+  "num_turns": 6,
+  "is_error": false,
+  "duration_s": 42.3,
+  "subtype": "success",
+  "returncode": 0
+}

@@ -1,0 +1,43 @@
+FFFFFFFFFFFFF                                                            [100%]
+=================================== FAILURES ===================================
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:70: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:110: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   AttributeError: 'Choice' object has no attribute 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:45: AttributeError: 'Choice' object has no attribute 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:56: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:94: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:102: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:28: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:65: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:39: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:81: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:81: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:81: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+/testbed/tests/test_tf_choice_descriptions_completion.py:86: TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+=========================== short test summary info ============================
+FAILED tests/test_tf_choice_descriptions_completion.py::test_case_insensitive
+FAILED tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged
+FAILED tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default
+FAILED tests/test_tf_choice_descriptions_completion.py::test_enum_choices - T...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_fish_output - Ty...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_info_dict - Type...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_items_carry_help
+FAILED tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key
+FAILED tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_zsh_output - Typ...
+13 failed in 0.15s

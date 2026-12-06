@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-choice-descriptions-completion"
+    },
+    "trial_name": "click-choice-descriptions-comple__5UGYzJH",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-choice-descriptions-completion\\oracle\\2026-12-06__21-19-47",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "7796617f-278c-4c7b-95cd-2cceceb2539b"
+}

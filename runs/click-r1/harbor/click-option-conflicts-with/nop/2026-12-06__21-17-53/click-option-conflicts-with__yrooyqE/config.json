@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-option-conflicts-with"
+    },
+    "trial_name": "click-option-conflicts-with__yrooyqE",
+    "trials_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-option-conflicts-with\\nop\\2026-12-06__21-17-53",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "de20e2d2-0a93-4e84-a2c8-48b5be417233"
+}

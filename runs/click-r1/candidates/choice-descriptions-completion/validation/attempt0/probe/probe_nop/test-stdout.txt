@@ -1,0 +1,27 @@
+[test.sh] test runner exit code: 1
+________________________________ test_info_dict ________________________________
+tests/test_tf_choice_descriptions_completion.py:102: in test_info_dict
+    info = click.Choice(["a", "b"], descriptions={"a": "Ay"}).to_info_dict()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+____________________ test_conversion_and_messages_unchanged ____________________
+tests/test_tf_choice_descriptions_completion.py:110: in test_conversion_and_messages_unchanged
+    described = click.Choice(["a", "b"], descriptions={"a": "Ay"})
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Choice.__init__() got an unexpected keyword argument 'descriptions'
+=========================== short test summary info ============================
+FAILED tests/test_tf_choice_descriptions_completion.py::test_items_carry_help
+FAILED tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged
+FAILED tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default
+FAILED tests/test_tf_choice_descriptions_completion.py::test_enum_choices - T...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key
+FAILED tests/test_tf_choice_descriptions_completion.py::test_case_insensitive
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]
+FAILED tests/test_tf_choice_descriptions_completion.py::test_zsh_output - Typ...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_fish_output - Ty...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_info_dict - Type...
+FAILED tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged
+13 failed, 2434 passed, 24 skipped, 31000 deselected, 1 xfailed in 14.21s
+[grade] reward=0.0 F2P 0/0 P2P 0/0

@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-06__21-14-00",
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-bytesize-param-type\\nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-bytesize-param-type"
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bytesize-param-type",
+  "title": "Add a ByteSize parameter type that parses human-readable sizes into integers",
+  "archetype": "new-parameter-type",
+  "accepted": true,
+  "attempts": 1,
+  "history": [
+    {
+      "attempt": 0,
+      "ok": true,
+      "problems": [],
+      "evidence": {
+        "base_existing_passing": 2434,
+        "base_existing_not_passing": 25,
+        "new_tests": 36,
+        "sim_nop_reward": 0.0,
+        "sim_oracle_reward": 1.0,
+        "sim_oracle_rerun_reward": 1.0,
+        "flaky_tests": 0,
+        "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+        "upstream_f2p_passing": 0,
+        "upstream_f2p_total": 36,
+        "review_clarity": 4,
+        "review_realism": 4,
+        "review_difficulty": "easy",
+        "mutation_score": 0.733,
+        "mutants": 30,
+        "mutants_killed": 22
+      }
+    }
+  ],
+  "seconds": 306,
+  "cost_usd": 0.251,
+  "task_dir": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-bytesize-param-type",
+  "f2p": 36,
+  "p2p": 2434,
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 36,
+    "sim_nop_reward": 0.0,
+    "sim_oracle_reward": 1.0,
+    "sim_oracle_rerun_reward": 1.0,
+    "flaky_tests": 0,
+    "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "upstream_f2p_passing": 0,
+    "upstream_f2p_total": 36,
+    "review_clarity": 4,
+    "review_realism": 4,
+    "review_difficulty": "easy",
+    "mutation_score": 0.733,
+    "mutants": 30,
+    "mutants_killed": 22
+  },
+  "harbor": {
+    "nop": {
+      "reward": 0.0,
+      "expected": 0.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 42.6,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-bytesize-param-type\\nop\\2026-12-06__21-14-00\\click-bytesize-param-type__3qJKTgi"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "expected": 1.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 38.8,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-bytesize-param-type\\oracle\\2026-12-06__21-14-40\\click-bytesize-param-type__TuvdyCi"
+    }
+  }
+}

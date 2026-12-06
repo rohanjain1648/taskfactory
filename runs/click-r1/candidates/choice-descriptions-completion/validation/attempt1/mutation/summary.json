@@ -1,0 +1,35 @@
+{
+  "mutants": 23,
+  "killed": 23,
+  "survived": [],
+  "score": 1.0,
+  "identity_ok": true,
+  "by_operator": {
+    "cmp": [
+      2,
+      2
+    ],
+    "negate_cond": [
+      4,
+      4
+    ],
+    "drop_stmt": [
+      11,
+      11
+    ],
+    "str_const": [
+      3,
+      3
+    ],
+    "return_none": [
+      2,
+      2
+    ],
+    "bool_const": [
+      1,
+      1
+    ]
+  },
+  "container_rc": 0,
+  "container_output": ""
+}

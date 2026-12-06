@@ -1,0 +1,23 @@
+{
+  "cid": "bytesize-param-type",
+  "test_file": "tests/test_tf_bytesize_param_type.py",
+  "meta": {
+    "title": "Add a ByteSize parameter type that parses human-readable sizes into integers",
+    "archetype": "new-parameter-type",
+    "difficulty": "easy",
+    "summary": "Add click.ByteSize, a ParamType converting strings like 10K, 1.5MiB or 2GB into integer byte counts with optional min/max bounds.",
+    "test_file": "tests/test_tf_bytesize_param_type.py"
+  },
+  "changed_files": [
+    "CHANGES.md",
+    "docs/api.md",
+    "docs/parameter-types.md",
+    "src/click/__init__.py",
+    "src/click/types.py",
+    "tests/test_tf_bytesize_param_type.py"
+  ],
+  "problems": [],
+  "session_id": null,
+  "cost_usd": 0.0,
+  "workdir": "D:\\downloads\\innodata\\taskfactory\\.work\\wc\\bytesize-param-type"
+}

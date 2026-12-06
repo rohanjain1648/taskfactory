@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__21-17-13",
+    "jobs_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-result-assertion-helpers\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-result-assertion-helpers"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+  "ok": false,
+  "problems": [
+    "the implementation breaks existing tests (must stay backwards compatible): tests/test_info_dict.py::test_parameter[Choice ParamType]"
+  ],
+  "f2p": [
+    "tests/test_tf_choice_descriptions_completion.py::test_case_insensitive",
+    "tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default",
+    "tests/test_tf_choice_descriptions_completion.py::test_enum_choices",
+    "tests/test_tf_choice_descriptions_completion.py::test_fish_output",
+    "tests/test_tf_choice_descriptions_completion.py::test_info_dict",
+    "tests/test_tf_choice_descriptions_completion.py::test_items_carry_help",
+    "tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key",
+    "tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]",
+    "tests/test_tf_choice_descriptions_completion.py::test_zsh_output"
+  ],
+  "p2p_count": 2433,
+  "compat_tests": [],
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 13
+  }
+}

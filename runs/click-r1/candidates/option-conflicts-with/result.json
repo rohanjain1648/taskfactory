@@ -1,0 +1,75 @@
+{
+  "id": "option-conflicts-with",
+  "title": "Let options declare other parameters they cannot be combined with",
+  "archetype": "option-validation-rule",
+  "accepted": true,
+  "attempts": 1,
+  "history": [
+    {
+      "attempt": 0,
+      "ok": true,
+      "problems": [],
+      "evidence": {
+        "base_existing_passing": 2434,
+        "base_existing_not_passing": 25,
+        "new_tests": 15,
+        "sim_nop_reward": 0.0,
+        "sim_oracle_reward": 1.0,
+        "sim_oracle_rerun_reward": 1.0,
+        "flaky_tests": 0,
+        "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+        "upstream_f2p_passing": 0,
+        "upstream_f2p_total": 15,
+        "review_clarity": 4,
+        "review_realism": 3,
+        "review_difficulty": "medium",
+        "mutation_score": 0.633,
+        "mutants": 30,
+        "mutants_killed": 19
+      }
+    }
+  ],
+  "seconds": 288,
+  "cost_usd": 0.274,
+  "task_dir": "D:\\downloads\\innodata\\taskfactory\\tasks\\click-option-conflicts-with",
+  "f2p": 15,
+  "p2p": 2434,
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 15,
+    "sim_nop_reward": 0.0,
+    "sim_oracle_reward": 1.0,
+    "sim_oracle_rerun_reward": 1.0,
+    "flaky_tests": 0,
+    "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "upstream_f2p_passing": 0,
+    "upstream_f2p_total": 15,
+    "review_clarity": 4,
+    "review_realism": 3,
+    "review_difficulty": "medium",
+    "mutation_score": 0.633,
+    "mutants": 30,
+    "mutants_killed": 19
+  },
+  "harbor": {
+    "nop": {
+      "reward": 0.0,
+      "expected": 0.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 37.2,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-option-conflicts-with\\nop\\2026-12-06__21-17-53\\click-option-conflicts-with__yrooyqE"
+    },
+    "oracle": {
+      "reward": 1.0,
+      "expected": 1.0,
+      "ok": true,
+      "exception": null,
+      "returncode": 0,
+      "seconds": 39.7,
+      "trial_dir": "D:\\downloads\\innodata\\taskfactory\\runs\\click-r1\\harbor\\click-option-conflicts-with\\oracle\\2026-12-06__21-18-30\\click-option-conflicts-with__DxhK5t7"
+    }
+  }
+}

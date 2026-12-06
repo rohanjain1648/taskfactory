@@ -1,0 +1,28 @@
+{
+  "reward": 0.0,
+  "fail_to_pass": {
+    "total": 13,
+    "passed": 0,
+    "failing": [
+      "tests/test_tf_choice_descriptions_completion.py::test_case_insensitive",
+      "tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged",
+      "tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default",
+      "tests/test_tf_choice_descriptions_completion.py::test_enum_choices",
+      "tests/test_tf_choice_descriptions_completion.py::test_fish_output",
+      "tests/test_tf_choice_descriptions_completion.py::test_info_dict",
+      "tests/test_tf_choice_descriptions_completion.py::test_items_carry_help",
+      "tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key",
+      "tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged",
+      "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]",
+      "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]",
+      "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]",
+      "tests/test_tf_choice_descriptions_completion.py::test_zsh_output"
+    ]
+  },
+  "pass_to_pass": {
+    "total": 2434,
+    "passed": 2434,
+    "failing": []
+  },
+  "collection_errors": []
+}

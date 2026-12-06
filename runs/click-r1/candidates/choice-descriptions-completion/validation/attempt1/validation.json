@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "problems": [],
+  "f2p": [
+    "tests/test_tf_choice_descriptions_completion.py::test_case_insensitive",
+    "tests/test_tf_choice_descriptions_completion.py::test_conversion_and_messages_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_descriptions_attribute_and_default",
+    "tests/test_tf_choice_descriptions_completion.py::test_enum_choices",
+    "tests/test_tf_choice_descriptions_completion.py::test_fish_output",
+    "tests/test_tf_choice_descriptions_completion.py::test_info_dict",
+    "tests/test_tf_choice_descriptions_completion.py::test_items_carry_help",
+    "tests/test_tf_choice_descriptions_completion.py::test_non_str_choice_key",
+    "tests/test_tf_choice_descriptions_completion.py::test_prefix_matching_unchanged",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[3]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[None]",
+    "tests/test_tf_choice_descriptions_completion.py::test_unknown_key_raises[nope]",
+    "tests/test_tf_choice_descriptions_completion.py::test_zsh_output"
+  ],
+  "p2p_count": 2434,
+  "compat_tests": [],
+  "evidence": {
+    "base_existing_passing": 2434,
+    "base_existing_not_passing": 25,
+    "new_tests": 13,
+    "sim_nop_reward": 0.0,
+    "sim_oracle_reward": 1.0,
+    "sim_oracle_rerun_reward": 1.0,
+    "flaky_tests": 0,
+    "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "upstream_f2p_passing": 0,
+    "upstream_f2p_total": 13,
+    "review_clarity": 4,
+    "review_realism": 4,
+    "review_difficulty": "easy",
+    "mutation_score": 1.0,
+    "mutants": 23,
+    "mutants_killed": 23
+  }
+}
