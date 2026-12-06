@@ -1,0 +1,48 @@
+# Repository profile for pallets/click.
+# Everything repository-specific lives here; the factory code is repo-agnostic
+# for any Python/pytest project (see docs/TECHNICAL.md, "Extending to zod / jsoncpp").
+
+[repo]
+name = "click"
+org = "pallets"
+url = "https://github.com/pallets/click.git"
+license = "BSD-3-Clause"
+language = "python"
+# Release tag 8.5.1 (2026-11-05). The full 40-char hash is what gets recorded.
+base_ref = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+# Used by the novelty gate: feature tests must NOT pass on upstream HEAD.
+upstream_ref = "main"
+default_branch = "main"
+source_dirs = ["src/click"]
+test_dir = "tests"
+docs_dirs = ["docs"]
+changelog = "CHANGES.md"
+
+[environment]
+base_image = "python:3.12-slim-bookworm"
+workdir = "/testbed"
+# Extra Debian packages the upstream test suite expects (click pager tests run `less`).
+system_packages = ["less"]
+install_cmd = "pip install -e . pytest==9.0.2"
+test_runner = "pytest"
+# Command run from the repo root; the factory appends its own plugin flags.
+test_cmd = "python -m pytest tests"
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[generation]
+# Feature archetypes the ideation stage must spread the 5 tasks across.
+archetypes = [
+  "new-parameter-type",        # a new ParamType / conversion rule
+  "option-validation-rule",    # new constraint or interaction between parameters
+  "help-and-formatting",       # new help/usage rendering behaviour
+  "context-and-invocation",    # Context / command lifecycle / group dispatch behaviour
+  "testing-utilities",         # click.testing.CliRunner / Result capabilities
+  "shell-completion",          # completion items / sources behaviour
+  "terminal-ui",               # click.termui helpers (prompt/confirm/progress/echo)
+  "decorators-and-api",        # new decorator or public API ergonomics
+]
+n_tasks = 5
+n_candidates = 12
