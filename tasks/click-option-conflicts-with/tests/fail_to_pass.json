@@ -1,0 +1,17 @@
+[
+  "tests/test_tf_option_conflicts_with.py::test_both_declare_single_error",
+  "tests/test_tf_option_conflicts_with.py::test_both_given_errors",
+  "tests/test_tf_option_conflicts_with.py::test_default_map_does_not_conflict",
+  "tests/test_tf_option_conflicts_with.py::test_default_map_plus_cli_other_side_ok",
+  "tests/test_tf_option_conflicts_with.py::test_defaults_do_not_conflict",
+  "tests/test_tf_option_conflicts_with.py::test_envvar_and_cli_conflict",
+  "tests/test_tf_option_conflicts_with.py::test_info_dict",
+  "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args0]",
+  "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args1]",
+  "tests/test_tf_option_conflicts_with.py::test_one_or_none_given_ok[args2]",
+  "tests/test_tf_option_conflicts_with.py::test_prompt_counts_as_supplied",
+  "tests/test_tf_option_conflicts_with.py::test_resilient_parsing_no_error",
+  "tests/test_tf_option_conflicts_with.py::test_single_string_accepted_and_attribute",
+  "tests/test_tf_option_conflicts_with.py::test_symmetric_declared_on_other_side",
+  "tests/test_tf_option_conflicts_with.py::test_unknown_name_raises_type_error"
+]

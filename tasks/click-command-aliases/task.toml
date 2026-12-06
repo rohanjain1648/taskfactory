@@ -1,0 +1,55 @@
+schema_version = "1.4"
+
+[task]
+name = "taskfactory/click-command-aliases"
+version = "1.0.0"
+description = "Support aliases for subcommands in groups"
+keywords = ["click", "python", "feature", "decorators-and-api"]
+authors = [{ name = "taskfactory (automated)" }]
+
+[metadata]
+task_type = "feature-development"
+title = "Support aliases for subcommands in groups"
+archetype = "decorators-and-api"
+difficulty = "medium"
+category = "software-engineering"
+repo = "pallets/click"
+repo_url = "https://github.com/pallets/click"
+base_ref = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+language = "python"
+test_runner = "pytest"
+fail_to_pass_count = 14
+pass_to_pass_count = 2434
+generator = "taskfactory 0.1.0"
+generator_models = ["opus", "sonnet", "sonnet"]
+validation_base_existing_passing = 2434
+validation_base_existing_not_passing = 25
+validation_new_tests = 14
+validation_sim_nop_reward = 0.0
+validation_sim_oracle_reward = 1.0
+validation_sim_oracle_rerun_reward = 1.0
+validation_flaky_tests = 0
+validation_upstream_commit = "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+validation_upstream_f2p_passing = 0
+validation_upstream_f2p_total = 14
+validation_review_clarity = 4
+validation_review_realism = 4
+validation_review_difficulty = "medium"
+validation_mutation_score = 0.833
+validation_mutants = 30
+validation_mutants_killed = 25
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 1200.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/testbed"
